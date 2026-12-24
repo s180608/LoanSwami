@@ -1,0 +1,1581 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loan Jathakam · Loan Clear</title>
+<meta name="claude:search" content="Loan Jathakam is a playful loan calculator for students who go abroad to study on an education loan (USA, UK, Canada, Australia, Germany, Ireland). An animated cartoon astrologer, Loan Swamiji, talks to the student in a typing speech bubble, asks their name and country, reacts live to their answers in Telugu with English below, then shows the student's numbers as the nine planets in a South Indian horoscope chart with their debt-free date in the centre, a countdown and what life looks like after the loan, a Shani tracker where tapping weekly treats makes a cartoon Shani grow and shows how they delay the loan, five shareable Swamiji status cards (a blessing darshanam, Swamiji TV breaking news, a wedding-card parody announcing your divorce from your loan, a Wanted poster for Shani, and a WhatsApp chat between Amma and Swamiji), funny predictions and remedies that are real calculations. Swamiji speaks his lines aloud with the phone's voice and a temple bell rings on the result. It remembers answers on the device for returning visitors and shows a live count of visits. Free, no sign-up, a dark cinematic night stage with gold lettering, a marigold garland, a rotating rasi mandala, an animated loading screen and a big seated Swamiji who blinks, nods, gets shocked and raises his hand to bless; his words appear one by one in the bubble after a typing pause and the answer cards slide up from the bottom.">
+<meta name="description" content="For Telugu students studying abroad: Loan Swamiji reads your education loan horoscope and tells you your debt-free muhurtham. Real maths, Telugu comedy. Free, no sign-up.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Loan Jathakam: when will my education loan clear?">
+<meta property="og:description" content="Loan Swamiji reads your loan horoscope and gives your debt-free muhurtham. Real maths, Telugu comedy, no sign-up.">
+<meta property="og:url" content="https://loan-swamiji-three.vercel.app/">
+<meta property="og:image" content="https://loan-swamiji-three.vercel.app/og.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0c0714">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Ramabhadra&family=Noto+Sans+Telugu:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c0714;--card:#1b1329;--ink:#f5ead8;--mute:#b9a8c8;--kum:#ff6b7d;--tur:#f5c04a;--leaf:#74c97a;--soft:#2a1d3b;--rule:#3b2c50;--gold:#f5c04a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Noto Sans Telugu",Inter,system-ui,sans-serif;overflow-x:clip;min-height:100vh}
+.te{font-family:"Noto Sans Telugu",Inter,sans-serif}.dsp{font-family:Ramabhadra,"Noto Sans Telugu",sans-serif;font-weight:400}
+.en{font-family:Inter,sans-serif;color:var(--mute);font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.toran{height:46px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='46'%3E%3Cpath d='M0 4Q32 12 64 4' stroke='%23a0522d' stroke-width='2' fill='none'/%3E%3Cpath d='M16 7q-7 14 0 30q7-16 0-30z' fill='%232e7d32'/%3E%3Cpath d='M16 9v26' stroke='%23175a1b' stroke-width='1'/%3E%3Ccircle cx='48' cy='12' r='7' fill='%23f39c12'/%3E%3Ccircle cx='48' cy='12' r='4' fill='%23e67e22'/%3E%3Ccircle cx='48' cy='12' r='1.6' fill='%23c0392b'/%3E%3C/svg%3E") repeat-x top left}
+.top{display:flex;justify-content:space-between;align-items:center;max-width:560px;margin:0 auto;padding:4px 18px 0}
+.brand{font:600 14px Inter,sans-serif;color:var(--mute);display:flex;gap:8px;align-items:center}
+.brand i{width:10px;height:10px;border-radius:50%;background:var(--kum);display:inline-block}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--rule)}.dots i.on{background:var(--kum)}
+main{max-width:560px;margin:0 auto;padding:6px 18px 40px}
+.screen{display:none;animation:in .35s ease}.screen.on{display:block}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.swami{display:block;margin:4px auto 0;width:150px;height:150px}
+.swami.sm{width:96px;height:96px}
+.say{position:relative;background:var(--card);border:2px solid var(--rule);border-radius:18px;padding:14px 16px;margin:8px 0 18px;text-align:center}
+.say::before{content:"";position:absolute;top:-10px;left:50%;margin-left:-9px;border:9px solid transparent;border-top:0;border-bottom-color:var(--rule)}
+.say h1,.say h2{margin:0;line-height:1.3}
+.say h1{font-size:clamp(28px,8vw,40px);color:var(--kum)}
+.say h2{font-size:clamp(21px,5.6vw,26px)}
+.say p{margin:4px 0 0}
+.btn{display:block;width:100%;min-height:54px;border:0;border-radius:14px;background:var(--kum);color:#fff;font:600 18px "Noto Sans Telugu",Inter,sans-serif;cursor:pointer;margin-top:18px;box-shadow:0 4px 0 light-dark(#8e0b20,#a3102a)}
+.btn small{display:block;font:500 12px "Noto Sans Telugu",Inter,sans-serif;opacity:.85}
+.btn:active{transform:translateY(2px);box-shadow:0 2px 0 light-dark(#8e0b20,#a3102a)}
+.btn:focus-visible,.ghost:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.ghost{display:inline-flex;align-items:center;gap:6px;background:none;border:0;color:var(--mute);font:500 15px "Noto Sans Telugu",Inter,sans-serif;cursor:pointer;min-height:44px;padding:0 4px}
+.note{font-size:13px;text-align:center;margin-top:14px}
+[hidden]{display:none!important}
+.snd{width:44px;height:44px;border-radius:50%;border:2px solid var(--rule);background:var(--card);font-size:20px;cursor:pointer;line-height:1;padding:0}
+.snd:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+.snd[aria-pressed=false]{opacity:.6}
+.top{gap:10px}.top .dots{margin-left:auto}
+.swami{animation:bob 3.2s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(-1.5deg)}}
+.swami .eyes{transform-box:fill-box;transform-origin:center;animation:blink 4.2s infinite}
+@keyframes blink{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+.swami .mouth{transform-box:fill-box;transform-origin:center;transform:scaleY(.35)}
+.talking .swami .mouth{animation:talk .15s ease-in-out infinite alternate}
+@keyframes talk{from{transform:scaleY(.25)}to{transform:scaleY(1.15)}}
+.talking .swami{animation:bob .9s ease-in-out infinite}
+.swami.sm{width:120px;height:120px}
+.say{cursor:pointer}
+.say [data-say]:empty::after,.say [data-say].typing::after{content:"▍";color:var(--kum);animation:caret .6s steps(1) infinite;margin-left:2px}
+@keyframes caret{50%{opacity:0}}
+.say [data-say-en]{transition:opacity .4s}
+.later{opacity:0;transform:translateY(12px);transition:opacity .4s ease,transform .4s ease;pointer-events:none}
+.ready .later{opacity:1;transform:none;pointer-events:auto}
+.ready .later:nth-child(n+4){transition-delay:.08s}
+.live{min-height:24px;margin:12px 4px 0;font-weight:600;color:var(--kum);text-align:center;line-height:1.4}
+.live .en{display:block;font-weight:400;font-size:13px}
+.live.pop{animation:pop .35s ease}
+@keyframes pop{0%{transform:scale(.92);opacity:.4}100%{transform:scale(1);opacity:1}}
+.namebox input{width:100%;min-height:54px;font:600 20px "Noto Sans Telugu",Inter,sans-serif;padding:10px 16px;border-radius:14px;border:2px solid var(--rule);background:var(--card);color:var(--ink)}
+.namebox input:focus{outline:3px solid var(--tur);outline-offset:2px;border-color:var(--kum)}
+.nav{gap:8px;flex-wrap:wrap}
+.seen{display:flex;flex-direction:column;align-items:center;gap:2px;margin:16px auto 0;padding:10px 18px;width:fit-content;max-width:100%;border-radius:999px;background:var(--card);border:2px solid var(--tur);text-align:center;font-size:16px;line-height:1.35}
+.seen b{font:800 19px Inter,sans-serif;color:var(--kum)}
+.seen .en{font-size:12px}
+.res .seen{margin:22px auto 0}
+</style>
+<div id="loader" class="loader" aria-hidden="true">
+  <p class="l-k">LOAN SWAMIJI</p>
+  <p class="l-pct"><span id="lpct">0</span>%</p>
+  <div class="l-bar"><i id="lbar"></i></div>
+  <p class="l-line" id="lline">Calculator ki pooja chestunna… 🪔</p>
+</div>
+<div id="gate" class="gate" hidden>
+  <svg class="g-mandala" viewBox="-160 -160 320 320" aria-hidden="true"></svg>
+  <div class="dust" aria-hidden="true"></div>
+  <div class="g-in">
+    <p class="g-pre">LOAN SWAMIJI PRESENTS</p>
+    <h1 class="g-title" aria-label="Loan Jathakam"><span class="g-r1">LOAN</span><span class="g-r2">JATHAKAM</span></h1>
+    <p class="g-te">లోన్ జాతకం</p>
+    <p class="g-tag">Nee loan eppudu teerutundo Swamiji cheptaru… lekkalu matram nijam 🔮</p>
+    <p class="g-tagen">When will your education loan clear? Real maths, Telugu comedy.</p>
+    <button type="button" id="enter" class="g-btn">Jathakam Choodandi 🔮🔊</button>
+    <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="te">తెలుగు</button><button type="button" data-lang="en">English</button></div>
+    <p class="g-foot">😂 Swamiji joke, lekkalu nijam • Mee numbers mee phone lone untayi 🔒</p>
+    <p class="g-foot">Made with ❤️ by <a href="https://chaitanya-portfolio-ten-mu.vercel.app" rel="noopener">Chaitanya</a></p>
+  </div>
+</div>
+<div id="stage" class="stage" data-mood="calm">
+  <svg class="garland" viewBox="0 0 520 70" preserveAspectRatio="none" aria-hidden="true"></svg>
+  <div class="top"><div class="brand"><i></i>Loan Jathakam</div><div class="dots" id="dots" aria-hidden="true"></div><button type="button" id="langBtn" class="snd lng" aria-label="Switch language">EN</button><button type="button" id="snd" class="snd" aria-pressed="true" aria-label="Swamiji voice on">🔊</button></div>
+  <div class="bub" id="bub" role="status" aria-live="polite"><p class="bte" id="bte"></p><p class="ben" id="ben"></p></div>
+  <div class="altar">
+    <svg class="mandala" viewBox="-160 -160 320 320" aria-hidden="true"></svg>
+    <div class="orbit" aria-hidden="true"><i style="--a:0deg;--c:#ff6b6b"></i><i style="--a:40deg;--c:#f5c04a"></i><i style="--a:80deg;--c:#7cc7ff"></i><i style="--a:120deg;--c:#74c97a"></i><i style="--a:160deg;--c:#c792ea"></i><i style="--a:200deg;--c:#ff9e4a"></i><i style="--a:240deg;--c:#9aa5b1"></i><i style="--a:280deg;--c:#e2e2e2"></i><i style="--a:320deg;--c:#6f7bd8"></i></div>
+    <div class="spot" aria-hidden="true"></div>
+    <div class="dust" aria-hidden="true"></div>
+    <div id="bigSw"><svg class="bsw" viewBox="0 0 320 330" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+<radialGradient id="bsSkin" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#e8b47c"/><stop offset="1" stop-color="#b97a48"/></radialGradient>
+<linearGradient id="bsRobe" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a2e"/><stop offset="1" stop-color="#b84a12"/></linearGradient>
+<linearGradient id="bsLap" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9651f"/><stop offset="1" stop-color="#8f3a0e"/></linearGradient>
+<linearGradient id="bsBrass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd877"/><stop offset="1" stop-color="#b8841f"/></linearGradient>
+<radialGradient id="bsFlame" cx="50%" cy="70%" r="60%"><stop offset="0" stop-color="#fff6c4"/><stop offset=".5" stop-color="#ffc23a"/><stop offset="1" stop-color="#ff6a00"/></radialGradient>
+<radialGradient id="bsHalo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffd36b" stop-opacity=".55"/><stop offset="1" stop-color="#ffd36b" stop-opacity="0"/></radialGradient>
+<linearGradient id="bsLeaf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e7c98d"/><stop offset="1" stop-color="#c9a160"/></linearGradient>
+</defs>
+<!-- seat -->
+<ellipse cx="160" cy="312" rx="132" ry="14" fill="#5a2d17"/>
+<ellipse cx="160" cy="306" rx="132" ry="13" fill="#7b4122" stroke="url(#bsBrass)" stroke-width="2.5"/>
+<!-- diya -->
+<g class="diya" transform="translate(34 282)">
+ <circle cx="0" cy="-16" r="22" fill="url(#bsHalo)" class="dglow"/>
+ <path d="M-16 0q16 14 32 0q-2 -6 -16 -6q-14 0 -16 6z" fill="url(#bsBrass)"/><path d="M14 -2l8 -5" stroke="#b8841f" stroke-width="3" stroke-linecap="round"/>
+ <path class="flame" d="M0 -6q-7 -8 0 -22q7 14 0 22z" fill="url(#bsFlame)"/>
+</g>
+<!-- palm-leaf books -->
+<g transform="translate(266 276)">
+ <rect x="-22" y="10" width="46" height="9" rx="3" fill="url(#bsLeaf)" stroke="#8a6a35"/>
+ <rect x="-18" y="1" width="42" height="9" rx="3" fill="url(#bsLeaf)" stroke="#8a6a35"/>
+ <rect x="-20" y="-8" width="44" height="9" rx="3" fill="url(#bsLeaf)" stroke="#8a6a35"/>
+ <path d="M2 -8v27" stroke="#8b1a1a" stroke-width="2.5"/>
+</g>
+<g class="sw-body">
+ <!-- lap -->
+ <path d="M48 300q-6 -34 40 -44q72 -14 144 0q46 10 40 44z" fill="url(#bsLap)"/>
+ <path d="M90 288q70 14 140 0" stroke="#7a2e0a" stroke-width="2" fill="none" opacity=".6"/>
+ <!-- torso robe -->
+ <path d="M84 282q-6 -70 36 -92q40 -14 80 0q42 22 36 92z" fill="url(#bsRobe)"/>
+ <!-- sash -->
+ <path d="M122 192l12 -3l92 96l-16 4z" fill="#f6ecd4"/><path d="M122 192l12 -3l92 96l-16 4z" fill="none" stroke="#e3a92a" stroke-width="3" stroke-dasharray="2 4"/>
+ <!-- mala -->
+ <path class="mala" d="M126 196q34 104 68 0" fill="none" stroke="#5b2a14" stroke-width="7" stroke-linecap="round" stroke-dasharray="0.1 8.5"/>
+ <circle cx="160" cy="276" r="6" fill="#c8102e"/>
+ <!-- left hand with palm leaf scroll (viewer left) -->
+ <g class="lhand">
+  <path d="M96 210q-22 36 -6 62" stroke="url(#bsRobe)" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(-8 112 272)"><rect x="80" y="262" width="74" height="16" rx="4" fill="url(#bsLeaf)" stroke="#8a6a35"/><path d="M86 268h60M86 273h52" stroke="#6b4a1f" stroke-width="1.2"/><path d="M95 262v16M140 262v16" stroke="#8b1a1a" stroke-width="2"/></g>
+  <ellipse cx="102" cy="276" rx="12" ry="10" fill="url(#bsSkin)"/>
+ </g>
+ <!-- right hand: calculator -->
+ <g class="rhand-calc">
+  <path d="M226 210q20 30 4 52" stroke="url(#bsRobe)" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <g transform="rotate(10 222 246)">
+   <rect x="204" y="222" width="38" height="50" rx="6" fill="#2b2b38" stroke="#111" stroke-width="1.5"/>
+   <rect x="209" y="228" width="28" height="12" rx="2" fill="#a8e6a1"/>
+   <text class="calcTxt" x="235" y="238" text-anchor="end" font-family="monospace" font-size="9" font-weight="700" fill="#1d3b1b">₹??</text>
+   <g fill="#e9e3d0"><rect x="210" y="245" width="7" height="5" rx="1"/><rect x="219.5" y="245" width="7" height="5" rx="1"/><rect x="229" y="245" width="7" height="5" rx="1" fill="#f4b400"/><rect x="210" y="253" width="7" height="5" rx="1"/><rect x="219.5" y="253" width="7" height="5" rx="1"/><rect x="229" y="253" width="7" height="5" rx="1"/><rect x="210" y="261" width="7" height="5" rx="1"/><rect x="219.5" y="261" width="7" height="5" rx="1"/><rect x="229" y="261" width="7" height="5" rx="1" fill="#c8102e"/></g>
+  </g>
+  <ellipse cx="216" cy="266" rx="12" ry="10" fill="url(#bsSkin)"/>
+ </g>
+ <!-- right hand: blessing (happy) -->
+ <g class="rhand-bless">
+  <circle cx="236" cy="150" r="40" fill="url(#bsHalo)" class="bglow"/>
+  <path d="M222 206q26 -18 16 -46" stroke="url(#bsRobe)" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <path d="M226 162q-2 -22 2 -30q4 -3 6 1l1 -6q3 -4 6 0l1 4q3 -4 6 0l0 5q3 -3 5 1q2 14 -4 26q-6 8 -15 6q-7 -1 -8 -7z" fill="url(#bsSkin)" stroke="#9a6236" stroke-width="1"/>
+  <circle cx="238" cy="152" r="3" fill="#c8102e"/>
+ </g>
+ <!-- head -->
+ <g class="sw-head">
+  <path d="M138 184h44v14h-44z" fill="#b97a48"/>
+  <ellipse cx="114" cy="134" rx="10" ry="13" fill="#c98b5e"/><ellipse cx="206" cy="134" rx="10" ry="13" fill="#c98b5e"/>
+  <ellipse cx="160" cy="128" rx="46" ry="52" fill="url(#bsSkin)"/>
+  <ellipse cx="146" cy="96" rx="16" ry="9" fill="#fff" opacity=".25"/>
+  <!-- grey side hair + shikha -->
+  <path d="M112 118q-8 22 6 40q-2 -20 6 -30z" fill="#e8e4dc"/><path d="M208 118q8 22 -6 40q2 -20 -6 -30z" fill="#e8e4dc"/>
+  <path class="shikha" d="M168 78q14 -14 6 -26q-2 12 -12 16q-6 4 -2 10z" fill="#ece8e0"/>
+  <!-- vibhuti + kumkum -->
+  <g stroke="#fffaf0" stroke-width="3.6" stroke-linecap="round" opacity=".95"><path d="M138 98h44"/><path d="M136 105h48"/><path d="M138 112h44"/></g>
+  <circle cx="160" cy="105" r="4" fill="#c8102e"/>
+  <!-- brows -->
+  <g class="brows" fill="#f1ede6"><path d="M130 124q12 -12 26 -4q-12 0 -26 8z"/><path d="M190 124q-12 -12 -26 -4q12 0 26 8z"/></g>
+  <!-- eyes variants -->
+  <g class="eyes e-open"><ellipse cx="145" cy="134" rx="7" ry="6" fill="#fff"/><ellipse cx="175" cy="134" rx="7" ry="6" fill="#fff"/><circle class="pupil" cx="146" cy="135" r="3.6" fill="#2a160a"/><circle class="pupil" cx="176" cy="135" r="3.6" fill="#2a160a"/><circle cx="147.3" cy="133.6" r="1.2" fill="#fff"/><circle cx="177.3" cy="133.6" r="1.2" fill="#fff"/></g>
+  <g class="e-shut" stroke="#2a160a" stroke-width="2.6" fill="none" stroke-linecap="round"><path d="M138 135q7 5 14 0"/><path d="M168 135q7 5 14 0"/></g>
+  <g class="e-shock"><circle cx="145" cy="133" r="9" fill="#fff" stroke="#2a160a" stroke-width="1.6"/><circle cx="175" cy="133" r="9" fill="#fff" stroke="#2a160a" stroke-width="1.6"/><circle cx="145" cy="133" r="2.4" fill="#2a160a"/><circle cx="175" cy="133" r="2.4" fill="#2a160a"/></g>
+  <!-- nose -->
+  <path d="M160 136q-6 14 -8 19q8 5 16 0q-2 -5 -8 -19z" fill="#b97a48"/>
+  <!-- cheeks -->
+  <circle cx="132" cy="152" r="7" fill="#e0785a" opacity=".35"/><circle cx="188" cy="152" r="7" fill="#e0785a" opacity=".35"/>
+  <!-- beard -->
+  <path d="M116 146q-6 46 20 74q14 16 24 44q10 -28 24 -44q26 -28 20 -74q-12 26 -44 26q-32 0 -44 -26z" fill="#f4f1ea"/>
+  <g stroke="#d8d2c6" stroke-width="1.4" fill="none" stroke-linecap="round"><path d="M138 196q8 24 18 42"/><path d="M182 196q-8 24 -18 42"/><path d="M160 192v54"/><path d="M126 176q6 16 16 28"/><path d="M194 176q-6 16 -16 28"/></g>
+  <!-- mouth -->
+  <g class="mouth"><ellipse cx="160" cy="168" rx="9" ry="6" fill="#5a1a10"/><ellipse cx="160" cy="171" rx="5" ry="2.4" fill="#d0574a"/></g>
+  <path class="smile" d="M150 166q10 9 20 0" stroke="#5a1a10" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <!-- moustache -->
+  <path d="M160 156q-14 -6 -30 2q-8 4 -14 -4q2 14 18 12q16 -2 26 -6z" fill="#fbf8f2"/>
+  <path d="M160 156q14 -6 30 2q8 4 14 -4q-2 14 -18 12q-16 -2 -26 -6z" fill="#fbf8f2"/>
+  <!-- sweat -->
+  <path class="sweat" d="M200 104q7 10 0 15q-7 -5 0 -15z" fill="#7cc7ff"/>
+ </g>
+</g>
+</svg></div>
+    <div class="burst" id="burst" aria-hidden="true"></div>
+  </div>
+</div>
+
+<main>
+<!-- 0 intro -->
+<section class="screen on" data-s="0">
+  <div id="sw0"></div>
+  <div class="say">
+    <h1 class="dsp">లోన్ జాతకం</h1>
+    <p class="en" style="font-size:16px;color:var(--ink);font-weight:600">Loan Jathakam</p>
+    <p class="te" style="margin-top:10px;font-weight:600" data-say></p>
+    <p class="en" data-say-en></p>
+  </div>
+  <div id="welcome" class="later" hidden>
+    <div class="wb"><p class="te dsp" style="font-size:22px;margin:0" id="wbName">మళ్ళీ వచ్చావా నాయనా!</p><p class="en" style="margin:2px 0 0">Welcome back! Swamiji remembers your numbers.</p></div>
+    <button class="btn" type="button" id="seeAgain">నా జాతకం మళ్ళీ చూపించు<small>Show my jathakam again</small></button>
+    <button class="ghost" type="button" id="fresh" style="width:100%;justify-content:center;margin-top:6px">కొత్తగా మొదలుపెట్టు · Start fresh</button>
+  </div>
+  <button class="btn go later" type="button" id="startBtn">జాతకం చూపించు<small>Read my jathakam</small></button>
+  <p class="seen" hidden></p>
+  <p class="note en">Swamiji is a joke. The maths is real. Your numbers stay on this phone only and are never sent anywhere. We only count visits, with no cookies and no personal data.</p>
+</section>
+
+<style>
+.opts{display:grid;gap:12px}
+.opt{position:relative;display:block;cursor:pointer}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt>span{display:block;padding:16px 18px;border-radius:14px;background:var(--card);border:2px solid var(--rule)}
+.opt b{display:block;font-size:19px;font-weight:600}
+.opt input:checked+span{border-color:var(--kum);background:var(--soft)}
+.opt input:focus-visible+span{outline:3px solid var(--tur);outline-offset:2px}
+.ctry{grid-template-columns:1fr 1fr;gap:10px}
+.ctry .opt>span{text-align:center;padding:12px 8px}
+.ctry .fl{display:block;font-style:normal;font-size:34px;line-height:1.1}
+.ctry .opt b{font-size:17px}
+.f{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:6px 16px}
+.row{padding:12px 0;border-top:1px dashed var(--rule)}.row:first-child{border-top:0}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.head label{font-size:16px;font-weight:600;line-height:1.3}.head label .en{display:block;font-size:12px;font-weight:400}
+.val{font:700 20px Inter,sans-serif;border:0;background:var(--soft);color:var(--ink);border-radius:10px;padding:6px 10px;min-height:42px;cursor:text;white-space:nowrap}
+.edit{font:700 20px Inter,sans-serif;width:8.5em;text-align:right;border:0;background:var(--soft);color:var(--ink);border-radius:10px;padding:6px 10px;min-height:42px}
+.val:focus-visible,.edit:focus{outline:3px solid var(--tur);outline-offset:1px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:38px;background:transparent;margin:2px 0 0;cursor:pointer}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--tur) var(--p,50%),var(--rule) var(--p,50%))}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:linear-gradient(to right,var(--tur) var(--p,50%),var(--rule) var(--p,50%))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:var(--kum);border:4px solid #fff;margin-top:-10px;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--kum);border:4px solid #fff}
+input[type=range]:focus-visible{outline:3px solid var(--tur);outline-offset:2px;border-radius:6px}
+.hint{font-size:12px;color:var(--mute);font-family:Inter,sans-serif}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+</style>
+
+<!-- 8 name -->
+<section class="screen" data-s="8">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="namebox later">
+    <label for="uname" class="en" style="display:block;margin:0 0 6px">Your first name (optional)</label>
+    <input id="uname" type="text" maxlength="20" autocomplete="given-name" placeholder="ఉదా: Chaitanya">
+  </div>
+  <button class="btn go later" type="button">తర్వాత<small>Next</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button><button class="ghost go" type="button" id="skipName">పేరు చెప్పను · Skip →</button></div>
+</section>
+
+<!-- 7 country -->
+<section class="screen" data-s="7">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="opts ctry later" role="radiogroup" aria-label="Country">
+    <label class="opt"><input type="radio" name="country" id="c-us" value="us"><span><i class="fl">🇺🇸</i><b class="te">అమెరికా</b><span class="en">USA</span></span></label>
+    <label class="opt"><input type="radio" name="country" id="c-uk" value="uk" checked><span><i class="fl">🇬🇧</i><b class="te">యూకే</b><span class="en">UK</span></span></label>
+    <label class="opt"><input type="radio" name="country" id="c-ca" value="ca"><span><i class="fl">🇨🇦</i><b class="te">కెనడా</b><span class="en">Canada</span></span></label>
+    <label class="opt"><input type="radio" name="country" id="c-au" value="au"><span><i class="fl">🇦🇺</i><b class="te">ఆస్ట్రేలియా</b><span class="en">Australia</span></span></label>
+    <label class="opt"><input type="radio" name="country" id="c-de" value="de"><span><i class="fl">🇩🇪</i><b class="te">జర్మనీ</b><span class="en">Germany</span></span></label>
+    <label class="opt"><input type="radio" name="country" id="c-ie" value="ie"><span><i class="fl">🇮🇪</i><b class="te">ఐర్లాండ్</b><span class="en">Ireland</span></span></label>
+  </div>
+  <button class="btn go later" type="button">తర్వాత<small>Next</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button></div>
+</section>
+
+<!-- 1 mode -->
+<section class="screen" data-s="1">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="opts later" role="radiogroup">
+    <label class="opt"><input type="radio" name="mode" id="modePlan" value="plan" checked><span><b class="te">ఇంకా రాబోతున్నా / చదువుతున్నా</b><span class="en">Still coming, or studying now</span></span></label>
+    <label class="opt"><input type="radio" name="mode" id="modeDone" value="done"><span><b class="te">చదువు అయిపోయింది</b><span class="en">Finished my studies</span></span></label>
+  </div>
+  <button class="btn go later" type="button">తర్వాత<small>Next</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button></div>
+</section>
+
+<!-- 2 loan -->
+<section class="screen" data-s="2">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="f later" id="g2"></div>
+  <p class="live later" aria-live="polite"></p>
+  <button class="btn go later" type="button">తర్వాత<small>Next</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button></div>
+</section>
+
+<!-- 3 studying -->
+<section class="screen" data-s="3">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="f later" id="g3"></div>
+  <p class="live later" aria-live="polite"></p>
+  <button class="btn go later" type="button">తర్వాత<small>Next</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button></div>
+</section>
+
+<!-- 4 job -->
+<section class="screen" data-s="4">
+  <div class="sw-sm"></div>
+  <div class="say" role="status"><h2 class="te" data-say></h2><p class="en" data-say-en></p></div>
+  <div class="f later" id="g4"></div>
+  <p class="live later" aria-live="polite"></p>
+  <button class="btn go later" type="button">జాతకం లెక్కపెట్టు<small>Calculate my jathakam</small></button>
+  <div class="nav later"><button class="ghost back" type="button">← Back</button></div>
+</section>
+
+<style>
+.spin{width:200px;height:200px;margin:30px auto 10px;display:block}
+.spin .orb{transform-origin:100px 100px;animation:orb 2.4s linear infinite}
+@keyframes orb{to{transform:rotate(360deg)}}
+.calc{text-align:center;min-height:60px}
+</style>
+<!-- 5 calculating -->
+<section class="screen" data-s="5" aria-live="polite">
+  <svg class="spin" viewBox="0 0 200 200" aria-hidden="true">
+    <circle cx="100" cy="100" r="80" fill="none" stroke="var(--rule)" stroke-width="2" stroke-dasharray="4 6"/>
+    <circle cx="100" cy="100" r="22" fill="var(--tur)"/><circle cx="100" cy="100" r="30" fill="none" stroke="var(--tur)" stroke-opacity=".35" stroke-width="6"/>
+    <g class="orb"><circle cx="100" cy="20" r="9" fill="var(--kum)"/><circle cx="180" cy="100" r="7" fill="var(--leaf)"/><circle cx="100" cy="180" r="8" fill="#5b6ea8"/><circle cx="20" cy="100" r="6" fill="#8a6a55"/><circle cx="157" cy="43" r="5" fill="#9b59b6"/><circle cx="43" cy="157" r="6" fill="#e67e22"/></g>
+  </svg>
+  <div class="calc"><p class="te dsp" id="calcTe" style="font-size:22px;margin:0"></p><p class="en" id="calcEn"></p></div>
+</section>
+
+<style>
+.res .say h2{display:block;margin:0}
+.res h2{font-size:22px;margin:26px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.res h2 .en{font-size:14px;font-weight:400}
+.chakra{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:repeat(4,minmax(78px,auto));border:3px solid var(--kum);background:var(--card);border-radius:6px;overflow:hidden}
+.h{border:1px solid var(--rule);padding:5px 5px 6px;display:flex;flex-direction:column;justify-content:space-between;gap:2px;min-height:78px}
+.h .r{font-size:10px;color:var(--mute);line-height:1.2}
+.h .p{font-size:12px;font-weight:700;color:var(--kum);line-height:1.2}
+.h .v{font:600 13px Inter,sans-serif;line-height:1.2;overflow-wrap:anywhere}
+.h .v small{display:block;font:400 10px "Noto Sans Telugu",Inter,sans-serif;color:var(--mute)}
+.mid{grid-row:2/4;grid-column:2/4;background:var(--soft);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:8px;border:1px solid var(--rule)}
+.mid .k{font-size:12px;line-height:1.3}
+.mid .big{font:700 clamp(22px,6.5vw,32px) Inter,sans-serif;color:var(--kum);line-height:1.1;margin:4px 0}
+.mid .d{font:600 13px Inter,sans-serif}
+.dasha{display:flex;height:34px;border-radius:8px;overflow:hidden;border:2px solid var(--rule);font:600 12px "Noto Sans Telugu",Inter,sans-serif}
+.dasha span{display:flex;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:0 6px}
+.dasha .st{background:#f9d77e;color:#3a1d0f}.dasha .rp{background:var(--kum);color:#fff}
+.dl{display:flex;justify-content:space-between;font:12px Inter,sans-serif;color:var(--mute);margin-top:4px}
+.pred{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pred li{background:var(--card);border:2px solid var(--rule);border-left:6px solid var(--tur);border-radius:12px;padding:12px 14px}
+.pred li.bad{border-left-color:var(--kum)}.pred li.good{border-left-color:var(--leaf)}
+.pred .t{font-weight:600;margin:0}.pred .en{margin:3px 0 0;font-size:13px}
+.pred .tag{font-size:12px;font-weight:700;color:var(--mute);display:block;margin-bottom:2px}
+.rem li{border-left-color:var(--leaf)}
+.rem .gain{font:700 14px Inter,sans-serif;color:var(--leaf)}
+.share{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.share .btn{margin:0;font-size:16px}
+.share a.btn{text-decoration:none;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#1f9d55;box-shadow:0 4px 0 #13703b}
+.wb{background:var(--soft);border:2px dashed var(--tur);border-radius:14px;padding:12px 14px;text-align:center;margin-bottom:4px}
+.life{background:linear-gradient(160deg,light-dark(#fff3cf,#3a2616),var(--card));border:2px solid var(--tur);border-radius:16px;padding:18px 16px}
+.free{text-align:center;padding-bottom:14px;border-bottom:1px dashed var(--rule);margin-bottom:12px}
+.free .n{font:800 clamp(40px,12vw,56px)/1 Inter,sans-serif;color:var(--kum);display:block}
+.free .te{font-weight:600}
+.perks{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.perks li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:center}
+.perks svg{width:44px;height:44px}
+.perks p{margin:0}.perks .t{font-weight:600}.perks .en{font-size:13px;margin-top:1px}
+.shani{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:16px}
+.shw{text-align:center}
+#shaniFig{height:160px;display:grid;place-items:center}
+#shaniFig svg{width:96px;height:96px;transition:transform .35s ease;display:block}
+.treats{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.treats li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--soft)}
+.treats .nm{font-weight:600;line-height:1.25}.treats .nm small{display:block;font:400 12px Inter,sans-serif;color:var(--mute)}
+.step{display:flex;align-items:center;gap:4px}
+.step button{width:44px;height:44px;border-radius:50%;border:2px solid var(--rule);background:var(--card);color:var(--ink);font:700 22px Inter,sans-serif;cursor:pointer;line-height:1}
+.step button:focus-visible{outline:3px solid var(--tur);outline-offset:1px}
+.step output{min-width:2.2em;text-align:center;font:700 18px Inter,sans-serif}
+.tsum{margin-top:12px;padding:12px 14px;border-radius:12px;border-left:6px solid var(--kum);background:var(--soft)}
+.tsum p{margin:0}.tsum .t{font-weight:600}
+.memebox{background:var(--card);border:2px solid var(--rule);border-radius:16px;padding:14px}
+#memeImg{display:block;width:min(100%,300px);height:auto;margin:0 auto;border-radius:12px;box-shadow:0 6px 24px rgba(58,29,15,.25);background:var(--soft);aspect-ratio:9/16}
+.mbtns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.mbtns .btn{margin:0;font-size:16px}
+#copied{text-align:center;min-height:22px;font:500 14px Inter,sans-serif;color:var(--leaf);margin-top:8px}
+</style>
+<!-- 6 result -->
+<section class="screen res" data-s="6">
+  <div id="swR"></div>
+  <div class="say"><h2 class="te" id="rHead" style="justify-content:center"></h2><p class="en" id="rHeadEn"></p></div>
+
+  <div class="chakra" id="chakra" aria-label="Your loan horoscope chart"></div>
+
+  <h2 class="te">దశ<span class="en">Your dasha timeline</span></h2>
+  <div class="dasha" id="dasha"></div>
+  <div class="dl" id="dl"></div>
+
+  <h2 class="te">ఫలితం<span class="en">Swamiji's predictions</span></h2>
+  <ul class="pred" id="pred"></ul>
+
+  <h2 class="te">అప్పు తీరాక జీవితం<span class="en">Life after the loan</span></h2>
+  <div class="life" id="life"></div>
+
+  <h2 class="te">శని tracker<span class="en">Your weekly treats</span></h2>
+  <div class="shani">
+    <div class="shw"><div id="shaniFig"></div><p class="te" id="shaniSay" style="margin:0;font-weight:600"></p><p class="en" id="shaniSayEn" style="margin:2px 0 0"></p></div>
+    <p class="en" style="margin:12px 0 8px">How many times a week do you have these? Tap + and −.</p>
+    <ul class="treats" id="treats"></ul>
+    <div class="tsum" id="tsum" aria-live="polite"></div>
+  </div>
+
+  <h2 class="te">పరిహారాలు<span class="en">Remedies (these are real maths)</span></h2>
+  <ul class="pred rem" id="rem"></ul>
+
+  <h2 class="te">Swamiji status cards<span class="en">5 crazy cards to share on WhatsApp and Instagram</span></h2>
+  <div class="memebox">
+    <img id="memeImg" alt="Your Swamiji status card" width="1080" height="1920">
+    <p id="memeCount" class="en" style="text-align:center;margin:8px 0 0;font-weight:600;color:var(--gold)"></p>
+    <p class="en" style="text-align:center;margin:8px 0 0;font-size:13px">On your phone, long-press the image to save it.</p>
+    <div class="mbtns">
+      <button class="btn" type="button" id="nextMeme" style="background:var(--tur);color:#3a1d0f;box-shadow:0 4px 0 #b88700">ఇంకో card<small>Next card</small></button>
+      <button class="btn" type="button" id="shareMeme">Share<small>Status కి పెట్టు</small></button>
+    </div>
+    <a id="saveMeme" class="ghost" download="loan-swamiji-card.png" href="#" style="width:100%;justify-content:center">Save image</a>
+  </div>
+
+  <p class="seen" hidden></p>
+  <div class="share">
+    <button class="btn" type="button" id="copy">Copy<small>నా జాతకం కాపీ చేయి</small></button>
+    <a class="btn" id="wa" href="#" target="_blank" rel="noopener">WhatsApp<small>Friends కి పంపు</small></a>
+  </div>
+  <div id="copied" aria-live="polite"></div>
+  <button class="btn" type="button" id="again" style="background:var(--ink);box-shadow:none">మళ్ళీ చూడు<small>Change my numbers</small></button>
+  <button class="ghost" type="button" id="forget" style="width:100%;justify-content:center;margin-top:8px">Forget my numbers on this phone</button>
+</section>
+</main>
+
+<style>
+footer{max-width:560px;margin:0 auto;padding:16px 18px 40px;border-top:1px dashed var(--rule);font:13px/1.5 Inter,sans-serif;color:var(--mute)}
+footer p{margin:0 0 8px}footer a{color:var(--kum);font-weight:600}
+.credit{color:var(--ink)}
+</style>
+<footer>
+  <p>Estimates only, not financial advice, and definitely not real astrology. While studying, interest is simple interest, as most Indian banks charge it. After that it's worked out monthly on what's left. Your loan is in rupees and your pay is in your new country's currency, so the exchange rate changes what you repay. Work rules shown are the general student visa limits; always check your own visa.</p>
+  <p class="credit">Designed and maintained by <a href="https://chaitanya-portfolio-ten-mu.vercel.app" rel="noopener">Chaitanya</a> · <a href="https://www.linkedin.com/in/varachaitanya-chadalavada" rel="noopener">LinkedIn</a> · <a href="https://github.com/s180608" rel="noopener">GitHub</a></p>
+</footer>
+
+<style>
+body{background:radial-gradient(130% 75% at 50% 28%,#2b1842 0%,#140b21 52%,#07040c 100%) fixed #07040c;color:var(--ink)}
+main{padding:0}
+main .screen>.say,.sw-sm,#sw0,#swR,.live,.spin{display:none!important}
+/* loader */
+.loader{position:fixed;inset:0;z-index:50;background:#050308;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;transition:opacity .6s ease}
+.loader.out{opacity:0;pointer-events:none}
+.l-k{font:600 13px Cinzel,serif;letter-spacing:.35em;color:#c9a24a;margin:0}
+.l-pct{font:800 clamp(64px,20vw,96px)/1 Cinzel,serif;margin:0;background:linear-gradient(180deg,#fff0b8,#f5c04a 45%,#b47b14);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 18px rgba(245,192,74,.35))}
+.l-bar{width:min(70vw,260px);height:3px;border-radius:2px;background:#2a2033;overflow:hidden}
+.l-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#b47b14,#ffe08a);box-shadow:0 0 10px #f5c04a}
+.l-line{font:500 14px Inter,"Noto Sans Telugu",sans-serif;color:#cdbfd9;min-height:22px;margin:8px 20px 0;text-align:center;animation:lfade .5s ease}
+@keyframes lfade{from{opacity:0;transform:translateY(6px)}}
+/* gate */
+.gate{position:fixed;inset:0;z-index:40;display:flex;align-items:center;justify-content:center;overflow:hidden;background:radial-gradient(90% 60% at 50% 40%,#3a1f52 0%,#160c24 55%,#060309 100%);transition:opacity .7s ease,transform .7s ease}
+.gate.out{opacity:0;transform:scale(1.08);pointer-events:none}
+.g-mandala{position:absolute;width:min(130vw,620px);top:50%;left:50%;translate:-50% -56%;opacity:.5;animation:spin 80s linear infinite}
+.g-in{position:relative;text-align:center;padding:20px;max-width:460px}
+.g-pre{font:600 12px Cinzel,serif;letter-spacing:.38em;color:#d8b25a;margin:0 0 12px;opacity:0;animation:rise .8s .2s ease forwards}
+.g-title{margin:0;font:800 clamp(44px,14vw,74px)/1.02 Cinzel,serif;letter-spacing:.04em}
+.g-title span{display:block}
+.g-title .ch{display:inline-block;background:linear-gradient(180deg,#fff3c4 0%,#f5c04a 50%,#a86f10 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(245,192,74,.45));opacity:0;transform:translateY(40px) rotateX(70deg);animation:chIn .7s cubic-bezier(.2,.9,.3,1.3) forwards}
+.g-r2{font-size:.72em}
+@keyframes chIn{to{opacity:1;transform:none}}
+.g-te{font:400 clamp(28px,8vw,38px) Ramabhadra,sans-serif;color:#ffd36b;margin:10px 0 0;opacity:0;animation:rise .8s 1.3s ease forwards}
+.g-tag{font:500 15px/1.5 Inter,sans-serif;color:#efe2ff;margin:16px 0 2px;opacity:0;animation:rise .8s 1.6s ease forwards}
+.g-tagen{font:400 13px Inter,sans-serif;color:#a995bd;margin:0;opacity:0;animation:rise .8s 1.75s ease forwards}
+.g-btn{position:relative;overflow:hidden;margin:26px auto 0;display:inline-flex;align-items:center;gap:8px;min-height:56px;padding:0 34px;border-radius:999px;border:0;cursor:pointer;font:700 18px Inter,sans-serif;color:#2a1405;background:linear-gradient(180deg,#ffe08a,#f5c04a 55%,#d69a1d);box-shadow:0 0 0 1px rgba(255,230,160,.6) inset,0 0 34px rgba(245,192,74,.45),0 6px 0 #8a5a0c;opacity:0;animation:rise .8s 2s ease forwards,glow 2.4s 2.8s ease-in-out infinite}
+.g-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3s 3s ease-in-out infinite}
+.g-btn:active{transform:translateY(3px);box-shadow:0 0 24px rgba(245,192,74,.4),0 3px 0 #8a5a0c}
+.g-btn:focus-visible,.lang button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@keyframes shine{60%,100%{transform:translateX(120%)}}
+@keyframes glow{50%{box-shadow:0 0 0 1px rgba(255,230,160,.6) inset,0 0 54px rgba(245,192,74,.7),0 6px 0 #8a5a0c}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.lang{display:inline-flex;margin:18px auto 0;padding:4px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(245,192,74,.3);opacity:0;animation:rise .8s 2.2s ease forwards}
+.lang button{border:0;background:none;color:#cdbfd9;font:600 14px "Noto Sans Telugu",Inter,sans-serif;padding:8px 16px;border-radius:999px;cursor:pointer;min-height:38px}
+.lang button[aria-pressed=true]{background:#f5c04a;color:#2a1405}
+.g-foot{font:12px Inter,sans-serif;color:#8f7ca3;margin:16px 0 0;opacity:0;animation:rise .8s 2.4s ease forwards}.g-foot+.g-foot{margin-top:4px}.g-foot a{color:#f5c04a}
+/* dust */
+.dust{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.dust i{position:absolute;bottom:-10px;width:var(--z,3px);height:var(--z,3px);border-radius:50%;background:#ffd98a;box-shadow:0 0 8px #f5c04a;opacity:0;animation:float var(--d,9s) var(--w,0s) linear infinite}
+@keyframes float{10%{opacity:.8}90%{opacity:.6}to{transform:translate(var(--x,20px),-110vh);opacity:0}}
+@keyframes spin{to{rotate:360deg}}
+/* stage */
+.stage{position:fixed;top:0;left:50%;transform:translateX(-50%);width:min(100%,520px);height:calc(100svh - var(--sheetH,0px));display:flex;flex-direction:column;z-index:1;transition:height .6s cubic-bezier(.2,.9,.25,1)}
+.garland{position:absolute;top:0;left:0;width:100%;height:62px;pointer-events:none}
+.garland .sw{transform-origin:50% 0;animation:swing 4s ease-in-out infinite}
+@keyframes swing{0%,100%{rotate:-1.2deg}50%{rotate:1.2deg}}
+.stage .top{position:relative;z-index:3;padding:10px 14px 0;max-width:none;width:100%}
+.brand{color:#d8b25a;font-family:Cinzel,serif;letter-spacing:.08em;font-size:13px;text-shadow:0 1px 6px #000}
+.brand i{background:var(--gold);box-shadow:0 0 10px var(--gold)}
+.dots i{background:#3b2c50}.dots i.on{background:var(--gold);box-shadow:0 0 6px var(--gold)}
+.snd{border:1px solid rgba(245,192,74,.4);background:rgba(20,12,30,.7);color:#ffe7a8;backdrop-filter:blur(6px)}
+.lng{font:700 13px Inter,sans-serif}
+.bub{position:relative;z-index:3;margin:12px 16px 0;padding:14px 18px 12px;min-height:72px;border-radius:20px;background:rgba(22,13,34,.82);border:1px solid rgba(245,192,74,.38);box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 30px rgba(245,192,74,.08);backdrop-filter:blur(8px);text-align:center;cursor:pointer}
+.bub::after{content:"";position:absolute;left:50%;bottom:-9px;width:16px;height:16px;margin-left:-8px;background:rgba(22,13,34,.95);border-right:1px solid rgba(245,192,74,.38);border-bottom:1px solid rgba(245,192,74,.38);transform:rotate(45deg)}
+.bub.pop{animation:bpop .35s cubic-bezier(.2,.9,.3,1.4)}
+@keyframes bpop{from{transform:scale(.94);opacity:.6}}
+.bte{margin:0;font:600 clamp(17px,4.6vw,20px)/1.45 "Noto Sans Telugu",Inter,sans-serif;color:#fff4dc}
+.bte .w{display:inline-block;animation:wIn .38s cubic-bezier(.2,.9,.3,1.2) both}
+.bte .w.on{animation:none}
+@keyframes wIn{from{opacity:0;transform:translateY(8px) scale(.9);filter:blur(5px)}}
+.ben{margin:6px 0 0;font:400 13.5px/1.45 Inter,sans-serif;color:#bfaed2;opacity:0;transform:translateY(4px);transition:opacity .45s,transform .45s}
+.ben.show{opacity:1;transform:none}
+.ben:empty{display:none}
+.dots3{display:inline-flex;gap:6px;padding:8px 0}
+.dots3 i{width:8px;height:8px;border-radius:50%;background:#f5c04a;animation:dot 1s ease-in-out infinite}
+.dots3 i:nth-child(2){animation-delay:.15s}.dots3 i:nth-child(3){animation-delay:.3s}
+@keyframes dot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
+.altar{position:relative;flex:1;min-height:0;display:flex;justify-content:center;align-items:flex-end;padding-top:14px}
+.mandala{position:absolute;width:min(118%,560px);aspect-ratio:1;left:50%;top:52%;translate:-50% -50%;opacity:.42;animation:spin 90s linear infinite;pointer-events:none}
+.spot{position:absolute;left:50%;bottom:4%;width:90%;height:70%;translate:-50% 0;background:radial-gradient(50% 50% at 50% 60%,rgba(255,170,70,.32),rgba(255,140,40,.08) 55%,transparent 72%);pointer-events:none}
+.orbit{position:absolute;left:50%;top:55%;width:min(92%,400px);aspect-ratio:1;translate:-50% -50%;animation:spin 40s linear infinite;pointer-events:none}
+.orbit i{position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--c);box-shadow:0 0 10px var(--c);transform:rotate(var(--a)) translateY(calc(min(46vw,200px) * -1));opacity:.75}
+#bigSw{position:relative;height:100%;max-height:400px;display:flex;align-items:flex-end;justify-content:center;width:100%}
+.bsw{height:100%;width:auto;max-width:94%;overflow:visible;filter:drop-shadow(0 18px 30px rgba(0,0,0,.55))}
+.stage.enter .bsw{animation:swIn 1s cubic-bezier(.2,.9,.3,1.15) both}
+@keyframes swIn{from{opacity:0;transform:translateY(60px) scale(.85)}}
+/* swamiji parts */
+.bsw .e-shut,.bsw .e-shock,.bsw .smile,.bsw .sweat,.bsw .rhand-bless{display:none}
+.bsw .sw-body{transform-origin:160px 305px;animation:breathe 3.8s ease-in-out infinite}
+@keyframes breathe{50%{transform:scale(1.012,1.022)}}
+.bsw .sw-head{transform-origin:160px 196px;animation:headIdle 6s ease-in-out infinite}
+@keyframes headIdle{0%,100%{rotate:0deg}30%{rotate:-2.5deg}70%{rotate:2deg}}
+.bsw .e-open{transform-box:fill-box;transform-origin:center;animation:blink 4.6s infinite}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+.bsw .pupil{animation:look 8s ease-in-out infinite}
+@keyframes look{0%,20%,100%{transform:none}30%,45%{transform:translateX(-2px)}55%,70%{transform:translateX(2px)}}
+.bsw .mouth{transform-box:fill-box;transform-origin:50% 30%;transform:scaleY(.28);transition:transform .15s}
+.stage.talk .bsw .mouth,body:has(.screen.talking) .bsw .mouth{animation:mouth .16s ease-in-out infinite alternate}
+@keyframes mouth{from{transform:scaleY(.25)}to{transform:scaleY(1.05)}}
+.stage.talk .bsw .sw-head,body:has(.screen.talking) .bsw .sw-head{animation:nod .9s ease-in-out infinite}
+@keyframes nod{0%,100%{rotate:-1.5deg;translate:0 0}50%{rotate:1.5deg;translate:0 1.5px}}
+.bsw .brows{transition:transform .3s}
+.bsw .flame{transform-box:fill-box;transform-origin:50% 100%;animation:flick .18s ease-in-out infinite alternate}
+@keyframes flick{from{transform:scale(.92,1) skewX(-3deg)}to{transform:scale(1.05,1.12) skewX(3deg)}}
+.bsw .dglow{animation:dglow 1.6s ease-in-out infinite alternate}@keyframes dglow{to{opacity:.6}}
+.bsw .shikha{transform-box:fill-box;transform-origin:20% 100%;animation:sway 3s ease-in-out infinite}@keyframes sway{50%{rotate:8deg}}
+.bsw .calcTxt{animation:cblink 1.2s steps(1) infinite}@keyframes cblink{50%{opacity:.35}}
+.stage[data-mood=happy] .bsw .e-open,.stage[data-mood=happy] .bsw .rhand-calc{display:none}
+.stage[data-mood=happy] .bsw .e-shut,.stage[data-mood=happy] .bsw .rhand-bless{display:inline}
+.stage[data-mood=happy]:not(.talk) .bsw .smile{display:inline}
+.stage[data-mood=happy]:not(.talk) .bsw .mouth{display:none}
+.bsw .rhand-bless{transform-origin:222px 206px;animation:bless .6s cubic-bezier(.2,.9,.3,1.4) both}
+@keyframes bless{from{rotate:40deg;opacity:0}}
+.bsw .bglow{animation:dglow 1.2s ease-in-out infinite alternate}
+.stage[data-mood=shock] .bsw .e-open{display:none}
+.stage[data-mood=shock] .bsw .e-shock,.stage[data-mood=shock] .bsw .sweat{display:inline}
+.stage[data-mood=shock] .bsw .brows{transform:translateY(-6px)}
+.stage[data-mood=shock] .bsw .sw-body{animation:shake .5s ease 2,breathe 3.8s .9s ease-in-out infinite}
+@keyframes shake{20%{translate:-4px 0}40%{translate:4px 0}60%{translate:-3px 0}80%{translate:2px 0}}
+.bsw .sweat{animation:sweat 1.4s ease-in infinite}@keyframes sweat{to{transform:translateY(10px);opacity:0}}
+.stage[data-mood=meditate] .bsw .e-open{display:none}
+.stage[data-mood=meditate] .bsw .e-shut{display:inline}
+.stage.moodpop .bsw .sw-head{animation:mpop .4s cubic-bezier(.2,.9,.3,1.5)}
+@keyframes mpop{40%{scale:1.05;translate:0 -4px}}
+body[data-s="5"] .mandala{animation-duration:6s;opacity:.75}
+body[data-s="5"] .orbit{animation-duration:3s}
+body[data-s="5"] .orbit i{opacity:1;width:12px;height:12px;margin:-6px}
+.burst{position:absolute;inset:0;pointer-events:none}
+.burst i{position:absolute;left:50%;top:45%;width:8px;height:8px;border-radius:50%;background:#ffd36b;box-shadow:0 0 12px #ffd36b;animation:burst 1.4s ease-out forwards}
+@keyframes burst{from{transform:translate(-50%,-50%) scale(.3);opacity:1}to{transform:translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(1);opacity:0}}
+/* bottom sheet */
+body:not([data-s="5"]):not([data-s="6"]) main .screen.on{position:fixed;z-index:5;bottom:0;left:50%;width:min(100%,520px);max-height:58svh;overflow-y:auto;overscroll-behavior:contain;transform:translate(-50%,110%);transition:transform .55s cubic-bezier(.2,.9,.25,1.05);animation:none;background:linear-gradient(180deg,#201535 0%,#140c22 100%);border-top:1px solid rgba(245,192,74,.5);border-radius:26px 26px 0 0;padding:8px 18px calc(20px + env(safe-area-inset-bottom));box-shadow:0 -24px 60px rgba(0,0,0,.65)}
+body:not([data-s="5"]):not([data-s="6"]) main .screen.on.ready{transform:translate(-50%,0)}
+body:not([data-s="5"]):not([data-s="6"]) main .screen.on::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.2);margin:0 auto 12px}
+body[data-s="5"] main .screen.on{display:none}
+.btn{border-radius:999px;background:linear-gradient(180deg,#ffe08a,#f5c04a 55%,#d69a1d);color:#2a1405;box-shadow:0 0 24px rgba(245,192,74,.28),0 4px 0 #8a5a0c;font-weight:700}
+.btn:active{box-shadow:0 0 16px rgba(245,192,74,.3),0 2px 0 #8a5a0c}
+.screen .btn:first-of-type{margin-top:14px}
+.opt>span,.f,.namebox input,.pred li,.shani,.memebox,.chakra{background:var(--card);border-color:var(--rule)}
+.opt input:checked+span{border-color:var(--gold);background:#2d2042;box-shadow:0 0 18px rgba(245,192,74,.2)}
+.opt>span{transition:transform .15s,border-color .2s}.opt:active>span{transform:scale(.97)}
+input[type=range]::-webkit-slider-thumb{background:var(--gold);border-color:#2a1405;box-shadow:0 0 12px rgba(245,192,74,.7)}
+input[type=range]::-moz-range-thumb{background:var(--gold);border-color:#2a1405}
+.val,.edit{background:#2d2042;color:#ffe7a8}
+.ghost{color:#b9a8c8}
+.note{color:#9583a8}
+.seen{background:#1b1329;border-color:rgba(245,192,74,.5)}.seen b{color:var(--gold)}
+.wb{background:#2a1d3b;border-color:rgba(245,192,74,.5)}
+/* result */
+body[data-s="6"] .stage{position:relative;top:auto;left:auto;transform:none;margin:0 auto;height:auto}
+body[data-s="6"] .altar{height:min(46vh,340px);flex:none}
+main .res{padding:6px 18px 30px;max-width:560px;margin:0 auto}
+.chakra{border:2px solid var(--gold)}
+.mid{background:#2a1d3b}.mid .big{color:var(--gold)}
+.h .p{color:var(--gold)}
+.res h2{color:#ffe7a8}
+.life{background:linear-gradient(160deg,#2d1f42,#1b1329);border-color:rgba(245,192,74,.5)}
+.free .n{color:var(--gold)}
+.treats li,.tsum{background:#2a1d3b}
+footer{display:none;border-color:var(--rule)}
+body[data-s="6"] footer{display:block}
+footer a{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){.stage{transition:none}body:not([data-s="5"]):not([data-s="6"]) main .screen.on{transition:none}}
+.ctry .opt>span{padding:8px 6px}.ctry .fl{font-size:26px}.ctry .opt b{font-size:15px}.opts.ctry{gap:8px}
+</style>
+<script>
+{
+const $ = id => document.getElementById(id);
+let SYM = '£';
+const gbp = n => SYM + Math.round(Math.abs(n)).toLocaleString('en-GB');
+const inr = n => '₹' + Math.round(Math.abs(n)).toLocaleString('en-IN');
+const lakh = n => n >= 1e7 ? '₹' + (n / 1e7).toFixed(2) + ' Cr' : '₹' + (n / 1e5).toFixed(1) + ' L';
+const dur = m => { const y = Math.floor(m / 12), mo = m % 12; return [y ? y + ' yr' + (y > 1 ? 's' : '') : '', mo ? mo + ' mo' : ''].filter(Boolean).join(' ') || '0 mo'; };
+const durTe = m => { const y = Math.floor(m / 12), mo = m % 12; return [y ? y + ' సంవత్సరాల' : '', mo ? mo + ' నెలల' : ''].filter(Boolean).join(' ') || 'కొన్ని రోజుల'; };
+const durTeN = m => { const y = Math.floor(m / 12), mo = m % 12; return [y ? (y === 1 ? '1 సంవత్సరం' : y + ' సంవత్సరాలు') : '', mo ? (mo === 1 ? '1 నెల' : mo + ' నెలలు') : ''].filter(Boolean).join(' ') || 'కొన్ని రోజులు'; };
+const monthName = (d, long) => d.toLocaleDateString('en-GB', { month: long ? 'long' : 'short', year: 'numeric' });
+
+// Loan Swamiji: an original cartoon astrologer. mood: calm | happy | shock
+function swami(mood) {
+  const eyes = {
+    calm: '<path d="M47 56q5 4 10 0M63 56q5 4 10 0" stroke="#3a1d0f" stroke-width="2.6" fill="none" stroke-linecap="round"/>',
+    happy: '<path d="M47 57q5-6 10 0M63 57q5-6 10 0" stroke="#3a1d0f" stroke-width="2.6" fill="none" stroke-linecap="round"/>',
+    shock: '<circle cx="52" cy="55" r="6" fill="#fff" stroke="#3a1d0f" stroke-width="2"/><circle cx="68" cy="55" r="6" fill="#fff" stroke="#3a1d0f" stroke-width="2"/><circle cx="52" cy="55" r="2" fill="#3a1d0f"/><circle cx="68" cy="55" r="2" fill="#3a1d0f"/>',
+    talk: '<g class="eyes"><ellipse cx="52" cy="56" rx="3.4" ry="4" fill="#3a1d0f"/><ellipse cx="68" cy="56" rx="3.4" ry="4" fill="#3a1d0f"/><circle cx="53.2" cy="54.6" r="1.1" fill="#fff"/><circle cx="69.2" cy="54.6" r="1.1" fill="#fff"/></g><path d="M46 49q6-3 11 0M63 49q6-3 11 0" stroke="#f3efe8" stroke-width="2.4" fill="none" stroke-linecap="round"/>'
+  }[mood];
+  const mouth = { calm: '<path d="M55 76q5 3 10 0" stroke="#3a1d0f" stroke-width="2.4" fill="none" stroke-linecap="round"/>', happy: '<path d="M52 74q8 9 16 0z" fill="#3a1d0f"/>', shock: '<ellipse cx="60" cy="77" rx="4.5" ry="6" fill="#3a1d0f"/>', talk: '<g class="mouth"><ellipse cx="60" cy="77" rx="6" ry="3.6" fill="#7a2b16"/><path d="M55 76.5q5 2 10 0" stroke="#f3efe8" stroke-width="1.4" fill="none"/></g>' }[mood];
+  const extra = mood === 'shock' ? '<path d="M88 34q5 8 0 12q-5-4 0-12z" fill="#7cc7ff"/><path d="M26 40l-8-6M24 52h-10" stroke="#c8102e" stroke-width="3" stroke-linecap="round"/>' : mood === 'happy' ? '<path d="M18 30l4 8 8 2-6 5 2 8-8-4-7 4 2-8-6-5 8-2z" fill="#f4b400"/>' : '';
+  return `<svg viewBox="0 0 120 130" aria-hidden="true">
+    <path d="M18 130q4-40 42-42q38 2 42 42z" fill="#e8742a"/><path d="M60 88l-22 42M60 88l22 42" stroke="#c75a17" stroke-width="3"/>
+    <path d="M36 98q24 16 48 0" stroke="#7a3b10" stroke-width="3" fill="none" stroke-dasharray="1 5" stroke-linecap="round"/>
+    <circle cx="60" cy="58" r="27" fill="#d9a066"/><circle cx="33" cy="60" r="5" fill="#d9a066"/><circle cx="87" cy="60" r="5" fill="#d9a066"/>
+    <path d="M46 41h28M46 45h28M46 49h28" stroke="#fff" stroke-width="2.2" stroke-linecap="round" opacity=".95"/><circle cx="60" cy="45" r="2.8" fill="#c8102e"/>
+    <path d="M37 66q2 30 23 32q21-2 23-32q-6 8-23 8q-17 0-23-8z" fill="#f3efe8"/><path d="M52 70q8 4 16 0" stroke="#f3efe8" stroke-width="5" stroke-linecap="round"/>
+    ${eyes}${mouth}${extra}
+    <g transform="rotate(-12 98 104)"><rect x="84" y="96" width="30" height="16" rx="3" fill="#e0c48a" stroke="#a77b3b" stroke-width="1.5"/><path d="M88 101h22M88 105h22M88 109h14" stroke="#a77b3b" stroke-width="1"/></g>
+  </svg>`;
+}
+$('sw0').innerHTML = swami('talk').replace('<svg ', '<svg class="swami" ');
+document.querySelectorAll('.sw-sm').forEach(el => el.innerHTML = swami('talk').replace('<svg ', '<svg class="swami sm" '));
+
+
+// Country settings. Work limits and minimum wages checked December 2026; pay and costs are rough defaults that students can change.
+const COUNTRIES = {
+  uk: { loan: 3500000, sym: '£', fx: 125, city: 'London', hrs: 20, wage: 12.71, flight: 650,
+    work: 'UK Student visa: up to 20 hours a week in term time.',
+    pt: [0, 400, 10, 250], spendS: [400, 2000, 25, 800], salary: [1200, 5000, 50, 2100], spendA: [600, 3000, 50, 1300],
+    ptHint: '20 hrs at the £12.71 minimum wage ≈ £254', salHint: '£30k a year ≈ £2,100 a month after tax',
+    treats: [['coffee', 'Coffee', 'కాఫీ షాప్', 3.5], ['meal', 'Meal deal', 'Meal deal', 4], ['ride', 'Uber ride', 'Uber', 12], ['delivery', 'Food delivery', 'Deliveroo / Uber Eats', 20], ['out', 'Eating out', 'బయట భోజనం', 18], ['shop', 'Shopping haul', 'Primark / online', 25]] },
+  us: { loan: 5000000, sym: '$', fx: 93, city: 'USA', hrs: 20, wage: 15, flight: 1300,
+    work: 'F-1 visa: up to 20 hours a week, on campus only, in term time.',
+    pt: [0, 500, 10, 300], spendS: [500, 3000, 25, 1200], salary: [2000, 12000, 100, 5500], spendA: [1000, 6000, 50, 2800],
+    ptHint: '20 hrs on campus at about $15 ≈ $300. Pay varies by state.', salHint: '$90k a year ≈ $5,500 a month after tax, roughly',
+    treats: [['coffee', 'Coffee', 'Starbucks', 6], ['meal', 'Quick lunch', 'Chipotle / Subway', 13], ['ride', 'Uber ride', 'Uber / Lyft', 20], ['delivery', 'Food delivery', 'DoorDash / Uber Eats', 30], ['out', 'Eating out', 'బయట భోజనం', 25], ['shop', 'Shopping haul', 'Amazon / Target', 40]] },
+  ca: { loan: 3000000, sym: 'C$', fx: 67, city: 'Toronto', hrs: 24, wage: 17, flight: 1500,
+    work: 'Study permit: up to 24 hours a week off campus in term time.',
+    pt: [0, 700, 10, 400], spendS: [600, 3000, 25, 1300], salary: [1500, 9000, 50, 4100], spendA: [1000, 5000, 50, 2500],
+    ptHint: '24 hrs at about C$17 ≈ C$408', salHint: 'C$65k a year ≈ C$4,100 a month after tax, roughly',
+    treats: [['coffee', 'Coffee', 'Tim Hortons', 3], ['meal', 'Quick lunch', 'Subway / A&W', 12], ['ride', 'Uber ride', 'Uber', 18], ['delivery', 'Food delivery', 'SkipTheDishes / Uber Eats', 30], ['out', 'Eating out', 'బయట భోజనం', 25], ['shop', 'Shopping haul', 'Walmart / Amazon', 40]] },
+  au: { loan: 3500000, sym: 'A$', fx: 65, city: 'Sydney', hrs: 24, wage: 26.44, flight: 1400,
+    work: 'Student visa: up to 48 hours a fortnight (about 24 a week) in term time.',
+    pt: [0, 900, 10, 630], spendS: [800, 4000, 25, 1800], salary: [2000, 10000, 50, 5200], spendA: [1200, 6000, 50, 3000],
+    ptHint: '24 hrs at the A$26.44 minimum wage ≈ A$635', salHint: 'A$80k a year ≈ A$5,200 a month after tax, roughly',
+    treats: [['coffee', 'Coffee', 'Flat white', 5.5], ['meal', 'Quick lunch', 'Sushi roll / Subway', 15], ['ride', 'Uber ride', 'Uber / DiDi', 25], ['delivery', 'Food delivery', 'Uber Eats / Menulog', 35], ['out', 'Eating out', 'బయట భోజనం', 30], ['shop', 'Shopping haul', 'Kmart / online', 50]] },
+  de: { loan: 1500000, sym: '€', fx: 105, city: 'Berlin', hrs: 20, wage: 13.9, flight: 700,
+    work: 'Student permit: 140 full or 280 half days a year, or up to 20 hours a week as a working student.',
+    pt: [0, 400, 10, 210], spendS: [500, 2000, 25, 950], salary: [1200, 7000, 50, 3000], spendA: [700, 3500, 50, 1500],
+    ptHint: '15 hrs at the €13.90 minimum wage ≈ €208', salHint: '€55k a year ≈ €3,000 a month after tax, roughly',
+    treats: [['coffee', 'Coffee', 'కాఫీ', 3.5], ['meal', 'Quick lunch', 'Döner', 7], ['ride', 'Taxi ride', 'Uber / Bolt', 15], ['delivery', 'Food delivery', 'Lieferando / Wolt', 22], ['out', 'Eating out', 'బయట భోజనం', 20], ['shop', 'Shopping haul', 'Primark / online', 30]] },
+  ie: { loan: 3000000, sym: '€', fx: 105, city: 'Dublin', hrs: 20, wage: 14.15, flight: 700,
+    work: 'Stamp 2: up to 20 hours a week in term time, 40 in holidays.',
+    pt: [0, 450, 10, 280], spendS: [600, 2500, 25, 1200], salary: [1300, 7000, 50, 3200], spendA: [800, 4000, 50, 1800],
+    ptHint: '20 hrs at the €14.15 minimum wage ≈ €283', salHint: '€50k a year ≈ €3,200 a month after tax, roughly',
+    treats: [['coffee', 'Coffee', 'కాఫీ షాప్', 4], ['meal', 'Meal deal', 'Meal deal', 6], ['ride', 'Taxi ride', 'Uber / Free Now', 15], ['delivery', 'Food delivery', 'Deliveroo / Just Eat', 25], ['out', 'Eating out', 'బయట భోజనం', 22], ['shop', 'Shopping haul', 'Penneys / online', 25]] },
+};
+let C = COUNTRIES.uk;
+const country = () => (document.querySelector('[name=country]:checked') || {}).value || 'uk';
+
+// Sliders: [group, id, Telugu label, English, min, max, step, value, format, hint]
+const FIELDS = [
+  ['g2', 'loan', 'అప్పు', 'Loan amount', 500000, 10000000, 50000, 3500000, v => lakh(v).replace(' L', ' lakh').replace(' Cr', ' crore')],
+  ['g2', 'interest', 'వడ్డీ రేటు', 'Interest rate a year', 5, 15, 0.25, 10, v => v + '%', 'Indian banks usually charge 7% to 12%'],
+  ['g2', 'fx', 'రూపాయి రేటు', '₹ for £1', 90, 150, 0.5, 125, v => '₹' + v, 'Check today\'s rate'],
+  ['g3', 'months', 'కోర్సు', 'Course length', 6, 36, 1, 12, v => v + ' months'],
+  ['g3', 'pt', 'Part-time జీతం', 'Part-time pay a week', 0, 400, 10, 250, v => gbp(v), '20 hrs at £12.71 ≈ £254'],
+  ['g3', 'spendS', 'నెల ఖర్చు', 'You spend a month', 400, 2000, 25, 800, v => gbp(v), 'Rent, food, travel, phone'],
+  ['g4', 'salary', 'నెల జీతం', 'Take-home pay a month', 1200, 5000, 50, 2100, v => gbp(v), '£30k a year ≈ £2,100 a month'],
+  ['g4', 'spendA', 'నెల ఖర్చు', 'You spend a month', 600, 3000, 50, 1300, v => gbp(v)],
+];
+for (const [g, id, te, en, min, max, step, val, , hint] of FIELDS) {
+  $(g).insertAdjacentHTML('beforeend', `<div class="row"><div class="head"><label for="${id}"><span class="te">${te}</span><span class="en">${en}</span></label><button type="button" class="val" id="v-${id}" aria-label="Type an exact ${en.toLowerCase()}"></button></div>
+    <input type="range" id="${id}" min="${min}" max="${max}" step="${step}" value="${val}">${hint ? `<div class="hint" id="h-${id}">${hint}</div>` : ''}</div>`);
+}
+const get = id => parseFloat($(id).value) || 0;
+function paint() {
+  for (const f of FIELDS) {
+    const r = $(f[1]);
+    r.style.setProperty('--p', ((r.value - r.min) / (r.max - r.min) * 100) + '%');
+    const b = $('v-' + f[1]); if (b) b.textContent = f[8](+r.value);
+  }
+}
+document.addEventListener('input', e => { if (e.target.type === 'range') paint(); });
+document.addEventListener('click', e => {
+  const b = e.target.closest('.val'); if (!b) return;
+  const id = b.id.slice(2), r = $(id);
+  const inp = document.createElement('input');
+  inp.type = 'number'; inp.className = 'edit'; inp.value = r.value; inp.inputMode = 'decimal';
+  b.replaceWith(inp); inp.focus(); inp.select();
+  const done = () => {
+    const v = parseFloat(inp.value);
+    if (!isNaN(v) && v >= 0) { r.max = Math.max(+r.max, v); r.min = Math.min(+r.min, v); r.value = v; }
+    inp.replaceWith(b); paint(); b.focus();
+  };
+  inp.addEventListener('blur', done, { once: true });
+  inp.addEventListener('keydown', k => { if (k.key === 'Enter') { k.preventDefault(); inp.blur(); } if (k.key === 'Escape') { inp.value = r.value; inp.blur(); } });
+});
+paint();
+
+function applyCountry(code, reset) {
+  C = COUNTRIES[code] || COUNTRIES.uk; SYM = C.sym;
+  for (const k of ['pt', 'spendS', 'salary', 'spendA']) {
+    const [mn, mx, st, df] = C[k], r = $(k);
+    r.min = mn; r.max = mx; r.step = st; if (reset) r.value = df;
+  }
+  if (reset) $('loan').value = C.loan;
+  const fr = $('fx'); fr.min = Math.round(C.fx * 0.7); fr.max = Math.round(C.fx * 1.3); if (reset) fr.value = C.fx;
+  document.querySelector('label[for=fx] .en').textContent = `₹ for ${SYM}1`;
+  $('h-pt').textContent = C.ptHint; $('h-salary').textContent = C.salHint;
+  const cr = $('c-' + code); if (cr) cr.checked = true;
+  if (window.__tr) renderTreats();
+  paint();
+}
+document.querySelectorAll('[name=country]').forEach(r => r.addEventListener('change', () => applyCountry(r.value, true)));
+applyCountry('uk', true);
+
+// Remember answers on this device only
+const KEY = 'loanJathakam.v1';
+const store = {
+  get() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { return null; } },
+  set(v) { try { localStorage.setItem(KEY, JSON.stringify(v)); } catch {} },
+  clear() { try { localStorage.removeItem(KEY); } catch {} }
+};
+function saveAnswers() {
+  const vals = {}; FIELDS.forEach(f => vals[f[1]] = +$(f[1]).value);
+  store.set({ done: isDone(), country: country(), name: uname(), vals });
+}
+function loadAnswers(saved) {
+  if (!saved || !saved.vals) return false;
+  applyCountry(saved.country || 'uk', true);
+  if (saved.name) $('uname').value = String(saved.name).slice(0, 20);
+  FIELDS.forEach(f => {
+    const r = $(f[1]), v = saved.vals[f[1]];
+    if (typeof v === 'number' && isFinite(v)) { r.max = Math.max(+r.max, v); r.min = Math.min(+r.min, v); r.value = v; }
+  });
+  $(saved.done ? 'modeDone' : 'modePlan').checked = true;
+  paint(); return true;
+}
+function resetAnswers() {
+  FIELDS.forEach(f => { const r = $(f[1]); r.min = f[4]; r.max = f[5]; r.value = f[7]; });
+  $('modePlan').checked = true; $('uname').value = ''; applyCountry(country(), true);
+}
+const saved = store.get();
+if (loadAnswers(saved)) { $('welcome').hidden = false; $('startBtn').hidden = true; if (uname()) $('wbName').textContent = `మళ్ళీ వచ్చావా ${uname()}!`; }
+
+
+// ---------- Swamiji's dialogue
+function uname() { return ($('uname').value || '').trim().slice(0, 20); }
+const nayana = () => uname() ? uname() : 'నాయనా';
+const CLINE = {
+  us: ['ఓహో, అమెరికా నా! Dollars లో సంపాదిస్తావు అన్నమాట.', 'Oho, America! Earning in dollars, then.'],
+  uk: ['యూకే నా! London rent గురించి నాకు బాగా తెలుసు…', 'The UK! I know all about London rent…'],
+  ca: ['కెనడా నా! చలి జాగ్రత్త, జాకెట్ వేసుకో.', 'Canada! Mind the cold, wear a jacket.'],
+  au: ['ఆస్ట్రేలియా నా! Beach లు పెద్దవి, rent కూడా పెద్దదే.', 'Australia! Big beaches, and big rents too.'],
+  de: ['జర్మనీ నా! Fees తక్కువ, కానీ German నేర్చుకోవాలి.', 'Germany! Low fees, but you\'ll have to learn German.'],
+  ie: ['ఐర్లాండ్ నా! వర్షం ఎక్కువ, tech ఉద్యోగాలు కూడా ఎక్కువే.', 'Ireland! Lots of rain, and lots of tech jobs too.'],
+};
+function speech(s) {
+  const n = uname();
+  switch (s) {
+    case 0: return ['నమస్కారం నాయనా! 🙏 నేను లోన్ స్వామీజీని. నీ అప్పు ఎప్పుడు తీరుతుందో చెప్తాను.', 'Namaskaram! I\'m Loan Swamiji. I\'ll tell you the exact month your education loan is gone.'];
+    case 8: return ['ముందు పరిచయం చేసుకుందాం. నీ పేరు ఏంటి నాయనా?', 'Let\'s get to know each other first. What\'s your name? It stays on your phone.'];
+    case 7: return [n ? `నమస్కారం ${n}! చెప్పు, ఏ దేశం వెళ్తున్నావు?` : 'సరే నాయనా, పేరు రహస్యమే. ఏ దేశం వెళ్తున్నావు?', n ? `Nice to meet you, ${n}! Which country are you studying in?` : 'Fine, keep your name a secret. Which country are you studying in?'];
+    case 1: { const [te, en] = CLINE[country()] || CLINE.uk; return [`${te} ఇప్పుడు చదువుతున్నావా, అయిపోయిందా?`, `${en} Are you studying now, or already finished?`]; }
+    case 2: return isDone()
+      ? [`సరే ${nayana()}, ఇప్పుడు అసలు విషయం… ఇంకా ఎంత అప్పు మిగిలి ఉంది?`, 'Now the real question… how much loan is left? Slide, or tap the number to type it.']
+      : [`సరే ${nayana()}, ఇప్పుడు అసలు విషయం… ఎంత అప్పు తీసుకున్నావు?`, 'Now the real question… how big is your loan? Slide, or tap the number to type it.'];
+    case 3: return ['చదువుతున్నప్పుడు part-time చేస్తావా? ఎంత వస్తుంది, ఎంత ఖర్చు అవుతుంది?', `While studying: what do you earn and spend? ${C.work}`];
+    case 4: return isDone()
+      ? [`చివరి ప్రశ్న ${nayana()}. ఇప్పుడు జీతం ఎంత, ఖర్చు ఎంత?`, 'Last question. Your pay that lands in the bank each month, and what you spend.']
+      : [`చివరి ప్రశ్న ${nayana()}. ఉద్యోగం వచ్చాక జీతం ఎంత, ఖర్చు ఎంత?`, 'Last question. After you get a job: the pay that lands in your bank, and what you spend.'];
+  }
+  return null;
+}
+
+// ---------- Swamiji's voice (phone's built-in text-to-speech) + temple bell
+let soundOn = true;
+try { soundOn = localStorage.getItem('loanJathakam.sound') !== 'off'; } catch {}
+const sndBtn = $('snd');
+function paintSnd() { sndBtn.textContent = soundOn ? '🔊' : '🔇'; sndBtn.setAttribute('aria-pressed', soundOn); sndBtn.setAttribute('aria-label', soundOn ? 'Swamiji voice on' : 'Swamiji voice off'); }
+paintSnd();
+const tts = window.speechSynthesis;
+let voices = [];
+const loadVoices = () => { try { voices = tts ? tts.getVoices() : []; } catch { voices = []; } };
+loadVoices(); if (tts) tts.onvoiceschanged = loadVoices;
+const pick = re => voices.find(v => re.test(v.lang));
+// Prefer a male voice so Swamiji sounds like Swamiji
+const MALE = /\b(mohan|ravi|rishi|prabhat|hemant|madhur|kumar|aarav|arjun|rahul|daniel|aaron|arthur|fred|alex|thomas|oliver|george|male|man)\b/i;
+const FEMALE = /\b(female|woman|shruti|heera|kalpana|swara|veena|lekha|neerja|aditi|raveena|priya|samantha|karen|moira|tessa|zira|susan|hazel|serena|kate|victoria|fiona|google uk english female)\b/i;
+function pickVoice() {
+  const by = re => voices.filter(v => re.test(v.lang) && !(LANG === 'en' && /^te/i.test(v.lang)));
+  const male = list => list.find(v => MALE.test(v.name));
+  const notFemale = list => list.find(v => !FEMALE.test(v.name));
+  const te = by(/^te([-_]|$)/i), inEn = by(/^en[-_]IN/i), hi = by(/^hi[-_]IN/i), en = by(/^en([-_]|$)/i);
+  const m = male(te) || male(inEn) || male(hi) || male(en);
+  if (m) return { v: m, te: /^te/i.test(m.lang), male: true };
+  const t = notFemale(te) || te[0]; if (t) return { v: t, te: true, male: false };
+  const e = notFemale(inEn) || inEn[0] || notFemale(en) || en[0]; if (e) return { v: e, te: false, male: false };
+  return null;
+}
+const clean = t => t.replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/gu, '').replace(/…/g, ', ').trim();
+let unlocked = false, speakingSec = null;
+// Inside the Claude viewer, use its built-in voice; on the live site, use the phone's voice
+let ctts = null;
+try { if (window.claude && window.claude.use) window.claude.use('tts').then(t => { ctts = t || null; }).catch(() => {}); } catch {}
+let ttsSeq = 0;
+function sayClaude(te, en, sec) {
+  const my = ++ttsSeq;
+  const on = () => { speakingSec = sec; sec && sec.classList.add('talking'); };
+  const off = () => { if (my === ttsSeq && speakingSec === sec) { sec && sec.classList.remove('talking'); speakingSec = null; } };
+  on();
+  (LANG === 'en' ? Promise.reject({ code: 'lang' }) : ctts.speak(clean(te), { language: 'te', rate: 0.95, voice: 'rounded' })).then(off).catch(err => {
+    const c = err && err.code;
+    if (my !== ttsSeq || c === 'viewer_stopped' || c === 'not_granted' || c === 'busy' || c === 'rate_limited') { off(); return; }
+    ctts.speak(clean(en), { language: 'en', rate: 0.95, voice: 'rounded' }).then(off).catch(off);
+  });
+}
+function sayAloud(te, en, sec) {
+  if (!soundOn || !unlocked) return;
+  if (ctts) { try { sayClaude(te, en, sec); } catch {} return; }
+  if (!tts) return;
+  try {
+    tts.cancel();
+    const pv = pickVoice();
+    const u = new SpeechSynthesisUtterance(clean(pv && pv.te && LANG === 'te' ? te : en));
+    if (pv) { u.voice = pv.v; u.lang = pv.v.lang; } else u.lang = 'en-IN';
+    // slow and deep, like an old Swamiji; go deeper when only a female voice exists
+    u.rate = 0.86; u.pitch = pv && pv.male ? 0.7 : 0.45;
+    if (sec) {
+      u.onstart = () => { speakingSec = sec; sec.classList.add('talking'); };
+      u.onend = u.onerror = () => { if (speakingSec === sec) sec.classList.remove('talking'); speakingSec = null; };
+    }
+    tts.speak(u);
+  } catch {}
+}
+function stopVoice() { ttsSeq++; try { ctts && ctts.stop && ctts.stop(); } catch {} try { tts && tts.cancel(); } catch {} if (speakingSec) speakingSec.classList.remove('talking'); }
+let actx = null;
+function bell() {
+  if (!soundOn) return;
+  try {
+    actx = actx || new (window.AudioContext || window.webkitAudioContext)();
+    const t0 = actx.currentTime, out = actx.createGain(); out.gain.value = 0.5; out.connect(actx.destination);
+    [[523.25, 1, 2.6], [1046.5, .5, 1.8], [1568, .28, 1.2], [2637, .14, .7], [784, .3, 2.2]].forEach(([f, a, d]) => {
+      const o = actx.createOscillator(), g = actx.createGain();
+      o.type = 'sine'; o.frequency.value = f; g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(a, t0 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d);
+      o.connect(g); g.connect(out); o.start(t0); o.stop(t0 + d + 0.05);
+    });
+  } catch {}
+}
+// browsers only allow sound after a tap, so unlock on the first one
+['pointerdown', 'keydown'].forEach(ev => document.addEventListener(ev, () => {
+  if (unlocked) return; unlocked = true;
+  try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); actx.resume && actx.resume(); } catch {}
+  loadVoices();
+}, { capture: true }));
+sndBtn.addEventListener('click', () => {
+  soundOn = !soundOn; try { localStorage.setItem('loanJathakam.sound', soundOn ? 'on' : 'off'); } catch {}
+  paintSnd(); if (!soundOn) stopVoice(); else { unlocked = true; const sec = document.querySelector('.screen.on'); const l = speech(+sec.dataset.s); if (l) sayAloud(l[0], l[1], sec); }
+});
+
+const graphemes = t => (window.Intl && Intl.Segmenter) ? [...new Intl.Segmenter('te', { granularity: 'grapheme' }).segment(t)].map(x => x.segment) : Array.from(t);
+const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+// ---------- The stage: Swamiji talks in the bubble word by word, then the sheet rises
+let LANG = 'te';
+try { LANG = localStorage.getItem('loanJathakam.lang') === 'en' ? 'en' : 'te'; } catch {}
+const stage = $('stage'), bub = $('bub'), bte = $('bte'), ben = $('ben');
+let bubT = [], bubDone = null, seqT = null;
+const clearBub = () => { bubT.forEach(clearTimeout); bubT = []; };
+function setMood(m) {
+  if (stage.dataset.mood === m) return;
+  stage.dataset.mood = m; stage.classList.remove('moodpop'); void stage.offsetWidth; stage.classList.add('moodpop');
+}
+function bubbleSay(te, en, o = {}) {
+  clearBub();
+  if (o.mood) setMood(o.mood);
+  const main = LANG === 'en' ? en : te, sub = LANG === 'en' ? '' : en;
+  const words = String(main).split(/\s+/).filter(Boolean);
+  ben.textContent = sub; ben.classList.remove('show');
+  bub.classList.remove('pop'); void bub.offsetWidth; bub.classList.add('pop');
+  let started = false;
+  const begin = () => { if (started) return; started = true; o.onStart && o.onStart(); };
+  const fin = () => {
+    clearBub(); begin();
+    bte.textContent = '';
+    words.forEach(w => { const sp = document.createElement('span'); sp.className = 'w on'; sp.textContent = w; bte.append(sp, ' '); });
+    ben.classList.add('show'); stage.classList.remove('talk'); bubDone = null; o.onDone && o.onDone();
+  };
+  bubDone = fin;
+  if (reduceMotion()) return fin();
+  const run = () => {
+    bte.textContent = ''; stage.classList.add('talk'); begin();
+    let t = 0;
+    words.forEach(w => {
+      bubT.push(setTimeout(() => { const sp = document.createElement('span'); sp.className = 'w'; sp.textContent = w; bte.append(sp, ' '); }, t));
+      t += (o.quick ? 70 : 120) + graphemes(w).length * (o.quick ? 14 : 26);
+    });
+    bubT.push(setTimeout(fin, t + 200));
+  };
+  if (o.quick) run();
+  else { bte.innerHTML = '<span class="dots3" aria-label="Swamiji is typing"><i></i><i></i><i></i></span>'; stage.classList.remove('talk'); bubT.push(setTimeout(run, 650)); }
+}
+function speak(sec, lines) {
+  clearTimeout(seqT);
+  sec.classList.remove('ready'); fitStage();
+  if (!lines) { sec.classList.add('ready'); fitStage(); return; }
+  const seq = Array.isArray(lines[0]) ? lines : [lines];
+  let i = 0;
+  const next = () => {
+    const [te, en, mood] = seq[i], last = i === seq.length - 1;
+    bubbleSay(te, en, { mood: mood || 'calm', onStart: () => sayAloud(te, en, sec), onDone: () => {
+      if (last) { if (sec.classList.contains('on')) { sec.classList.add('ready'); fitStage(); } return; }
+      i++; let w = 0;
+      const wait = () => { if (!sec.classList.contains('on')) return; if (speakingSec && w < 30) { w++; seqT = setTimeout(wait, 200); } else seqT = setTimeout(next, 450); };
+      seqT = setTimeout(wait, 500);
+    } });
+  };
+  next();
+}
+bub.addEventListener('click', () => { if (bubDone) bubDone(); });
+function fitStage() {
+  const s = +document.body.dataset.s, sec = document.querySelector('main .screen.on');
+  const h = sec && s !== 5 && s !== 6 && sec.classList.contains('ready') ? sec.offsetHeight : 0;
+  document.documentElement.style.setProperty('--sheetH', h + 'px');
+}
+if (window.ResizeObserver) { const ro = new ResizeObserver(() => fitStage()); document.querySelectorAll('main .screen').forEach(el => ro.observe(el)); }
+addEventListener('resize', fitStage);
+const moodOf = en => /\?!|too high|whole salary|This much|That little|Whoa|No part-time/i.test(en) ? 'shock' : /Well done|lucky|Big salary|Small loan|normal|grow/i.test(en) ? 'happy' : 'calm';
+const calcTxt = () => document.querySelector('#bigSw .calcTxt');
+
+// Live reactions while sliding
+const def = k => (C[k] || [0, 0, 0, 0])[3];
+function reaction(id, v) {
+  const r = {
+    loan: v >= 6000000 ? ['అమ్మో! ఇంత అప్పా?! గుండె జారిపోయింది.', 'Whoa! That big a loan?! My heart just slipped.'] : v <= 1500000 ? ['చిన్న అప్పే, భయపడకు.', 'Small loan. Don\'t worry.'] : ['సరే సరే, మామూలే.', 'Okay, that\'s normal.'],
+    interest: v >= 12 ? ['ఏ బ్యాంక్ ఇది? వడ్డీ మరీ ఎక్కువ!', 'Which bank is this? That interest is too high!'] : v <= 8 ? ['మంచి రేటు దొరికింది, అదృష్టవంతుడివి!', 'Good rate. You\'re lucky!'] : null,
+    pt: v === 0 ? ['Part-time లేదా? అమ్మానాన్నలే దిక్కు.', 'No part-time? Then Amma and Nanna are your only hope.'] : v >= C.hrs * C.wage * 0.95 ? ['కష్టపడుతున్నావు, శభాష్!', 'Working hard. Well done!'] : null,
+    spendS: v >= def('spendS') * 1.4 ? ['ఇంత ఖర్చా? రోజూ బయట తింటున్నావా?', 'This much? Are you eating out every day?'] : v <= def('spendS') * 0.7 ? ['అంత తక్కువా? సరిగ్గా తింటున్నావా అసలు?', 'That little? Are you even eating properly?'] : null,
+    salary: v >= def('salary') * 1.5 ? ['ఓహో! పెద్ద జీతం! పండక్కి treat నీదే.', 'Oho! Big salary! The festival treat is on you.'] : v <= def('salary') * 0.7 ? ['జీతం కొంచెం తక్కువే… పర్లేదు, పెరుగుతుంది.', 'A bit low… it\'s okay, it will grow.'] : null,
+    spendA: v >= get('salary') * 0.85 ? ['జీతం అంతా ఖర్చే నా?! అప్పు ఎలా తీరుతుంది?', 'You spend your whole salary?! How will the loan clear?'] : null,
+  }[id];
+  return r === undefined ? null : r;
+}
+let liveT;
+document.addEventListener('input', e => {
+  if (e.target.type !== 'range') return;
+  const sec = e.target.closest('.screen'), live = sec && sec.querySelector('.live'); if (!live) return;
+  if (e.target.id === 'loan' && calcTxt()) calcTxt().textContent = (+e.target.value / 1e5).toFixed(0) + 'L';
+  const r = reaction(e.target.id, +e.target.value); if (!r) return;
+  clearTimeout(liveT);
+  liveT = setTimeout(() => {
+    if (bub.dataset.k === r[0]) return; bub.dataset.k = r[0];
+    bubbleSay(r[0], r[1], { quick: true, mood: moodOf(r[1]) });
+    sayAloud(r[0], r[1], sec);
+  }, 180);
+});
+$('uname').addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); show(flow()[flow().indexOf(cur) + 1]); } });
+$('skipName').addEventListener('click', () => { $('uname').value = ''; });
+
+// Screens
+const screens = [...document.querySelectorAll('.screen')];
+let cur = 0;
+const isDone = () => $('modeDone').checked;
+const flow = () => isDone() ? [0, 8, 7, 1, 2, 4, 5, 6] : [0, 8, 7, 1, 2, 3, 4, 5, 6];
+function show(s) {
+  stopVoice();
+  cur = s; document.body.dataset.s = s; clearTimeout(seqT); bub.dataset.k = '';
+  screens.forEach(el => el.classList.toggle('on', +el.dataset.s === s));
+  const f = flow().filter(x => ![0, 5, 6].includes(x)), i = f.indexOf(s);
+  $('dots').innerHTML = i >= 0 ? f.map((_, k) => `<i class="${k <= i ? 'on' : ''}"></i>`).join('') : '';
+  const sec = document.querySelector(`.screen[data-s="${s}"]`);
+  if (s !== 5 && s !== 6) speak(sec, speech(s));
+  if (s === 5) calculating();
+  if (s === 6) { result(); bubbleSay($('rHead').textContent, $('rHeadEn').textContent, {}); window.burst && window.burst(); }
+  fitStage();
+  scrollTo({ top: 0, behavior: 'smooth' });
+}
+document.addEventListener('click', e => {
+  const f = flow(), i = f.indexOf(cur);
+  if (e.target.closest('.go')) show(f[i + 1]);
+  if (e.target.closest('.back')) show(f[Math.max(0, i - 1)]);
+});
+$('again').addEventListener('click', () => show(2));
+$('seeAgain').addEventListener('click', () => show(6));
+$('fresh').addEventListener('click', () => { store.clear(); resetAnswers(); $('welcome').hidden = true; $('startBtn').hidden = false; show(1); });
+$('forget').addEventListener('click', () => { store.clear(); resetAnswers(); $('welcome').hidden = true; $('startBtn').hidden = false; show(0); });
+
+const LINES = () => [
+  ['గ్రహాలు లెక్కపెడుతున్నాను…', 'Counting the planets…'],
+  [`శనిని ${C.city} rent నుంచి బయటకి లాగుతున్నాను…`, `Pulling Shani out of your ${C.city} rent…`],
+  ['గురుడి జీతం చెక్ చేస్తున్నాను…', 'Checking Guru\'s salary slip…'],
+  ['ముహూర్తం దొరికింది!', 'Found your muhurtham!'],
+];
+let timer;
+function calculating() {
+  let k = 0; clearInterval(timer); const LN = LINES(); stopVoice();
+  setMood('meditate');
+  const step = () => { $('calcTe').textContent = LN[k][0]; $('calcEn').textContent = LN[k][1]; bubbleSay(LN[k][0], LN[k][1], { quick: true, mood: k === LN.length - 1 ? 'happy' : 'meditate' }); k++; if (k === LN.length) { clearInterval(timer); setTimeout(() => cur === 5 && show(6), 650); } };
+  step(); timer = setInterval(step, matchMedia('(prefers-reduced-motion: reduce)').matches ? 300 : 1100);
+}
+
+// The real maths
+function monthsToClear(P, rm, pay) {
+  if (P <= 0) return 0;
+  if (pay <= P * rm) return Infinity;
+  return rm ? Math.ceil(-Math.log(1 - rm * P / pay) / Math.log(1 + rm)) : Math.ceil(P / pay);
+}
+function plan(o) {
+  const rm = o.rate / 100 / 12, monthInt = o.loan * o.rate / 100 / 12;
+  const months = o.done ? 0 : o.months;
+  const earn = o.pt * 52 / 12, save = o.done ? 0 : earn - o.spendS;
+  const after = Math.max(0, o.loan + monthInt * months - Math.max(0, save) * months * o.fx);
+  const saveA = o.salary - o.spendA, pay = saveA * o.fx;
+  const m = monthsToClear(after, rm, pay);
+  return { rm, monthInt, months, earn, save, after, saveA, pay, m, total: isFinite(m) ? months + m : Infinity };
+}
+
+const ICONS = {"plane": "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"21\" fill=\"#fdeccb\"/><path fill=\"#c8102e\" d=\"M33 25v-2l-9-5.5V11a1.6 1.6 0 0 0-3.2 0v6.5L12 23v2l8.8-2.7V28l-2.2 1.6V31l3.8-1.1 3.8 1.1v-1.4L24 28v-5.7z\"/></svg>", "home": "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"21\" fill=\"#e6f2e6\"/><path d=\"M12 22l10-8 10 8v10H12z\" fill=\"#2e7d32\"/><rect x=\"19\" y=\"25\" width=\"6\" height=\"7\" fill=\"#fff\"/></svg>", "gift": "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"21\" fill=\"#fdeccb\"/><rect x=\"12\" y=\"19\" width=\"20\" height=\"14\" rx=\"2\" fill=\"#f4b400\"/><rect x=\"11\" y=\"15\" width=\"22\" height=\"5\" rx=\"1\" fill=\"#c8102e\"/><path d=\"M22 15v18\" stroke=\"#c8102e\" stroke-width=\"3\"/><path d=\"M22 15q-6-7-8-2q2 3 8 2q6 1 8-2q-2-5-8 2\" fill=\"#c8102e\"/></svg>", "plate": "<svg viewBox=\"0 0 44 44\" aria-hidden=\"true\"><circle cx=\"22\" cy=\"22\" r=\"21\" fill=\"#fbe3e6\"/><ellipse cx=\"22\" cy=\"27\" rx=\"13\" ry=\"5\" fill=\"#fff\" stroke=\"#c8102e\" stroke-width=\"1.5\"/><path d=\"M13 26q9-12 18 0z\" fill=\"#f4b400\"/><circle cx=\"19\" cy=\"21\" r=\"1.4\" fill=\"#c8102e\"/><circle cx=\"24\" cy=\"19\" r=\"1.4\" fill=\"#2e7d32\"/><circle cx=\"27\" cy=\"23\" r=\"1.4\" fill=\"#c8102e\"/></svg>"};
+
+// ---------- Shani tracker
+const SK = '#c98b5e', INK = '#1d1424';
+function head(cx, cy, eyes, mouth, r = 26) {
+  return `<circle cx="${cx}" cy="${cy}" r="${r}" fill="${SK}"/>
+  <path d="M${cx - r} ${cy - 2}q0-${r + 6} ${r} -${r + 6}t${r} ${r + 6}q-8-12-22-12q-6 8-18 6q-12 0-${r - 14} 6z" fill="${INK}"/>
+  <circle cx="${cx - r}" cy="${cy + 2}" r="4" fill="${SK}"/><circle cx="${cx + r}" cy="${cy + 2}" r="4" fill="${SK}"/>${eyes}${mouth}`;
+}
+const SCENES = {
+  // hand on chin, eyes rolled up: "thinking hard"
+  think: () => `<rect width="200" height="150" fill="#cfc6b8"/><rect y="150" width="200" height="50" fill="#a89a86"/>
+    <path d="M45 200q5-60 55-62q50 2 55 62z" fill="#e8553a"/><path d="M85 140l15 18 15-18" fill="#fff" opacity=".8"/>
+    ${head(100, 98, `<circle cx="92" cy="90" r="3" fill="${INK}"/><circle cx="114" cy="90" r="3" fill="${INK}"/><path d="M84 82l14-3M108 79l14 3" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`, `<path d="M92 114q8-4 18 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`)}
+    <path d="M150 200q4-40-14-58q-10-8-20 4l-6 8" stroke="${SK}" stroke-width="15" fill="none" stroke-linecap="round"/><circle cx="110" cy="124" r="9" fill="${SK}"/>`,
+  // slumped blank stare with tea glass
+  stare: () => `<rect width="200" height="150" fill="#bfc7cc"/><rect y="150" width="200" height="50" fill="#8e979c"/><rect x="128" y="30" width="44" height="56" fill="#e9b44c" opacity=".7"/>
+    <path d="M40 200q4-56 60-58q56 2 60 58z" fill="#5a6b8c"/><path d="M70 150q30 18 60 0" stroke="#3e4b66" stroke-width="5" fill="none"/>
+    ${head(98, 104, `<path d="M84 98h14M104 98h14" stroke="${INK}" stroke-width="3.5" stroke-linecap="round"/><path d="M84 104q7 4 14 0M104 104q7 4 14 0" stroke="#8a5a3b" stroke-width="2" fill="none"/>`, `<path d="M92 122h14" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`)}
+    <rect x="136" y="168" width="16" height="22" rx="2" fill="#fff" opacity=".8"/><rect x="137" y="174" width="14" height="15" fill="#b5651d"/>`,
+  // two-panel walk: before and after EMI
+  walk: () => {
+    const guy = (x, happy) => `<g transform="translate(${x} 0)">
+      <path d="M34 200l6-50h40l6 50z" fill="#f5c04a"/><path d="M40 150l-12 34M80 150l12 34" stroke="${SK}" stroke-width="10" stroke-linecap="round"/>
+      ${head(60, 118, happy ? `<path d="M48 114q5-6 10 0M64 114q5-6 10 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>` : `<circle cx="53" cy="116" r="3" fill="${INK}"/><circle cx="69" cy="116" r="3" fill="${INK}"/><path d="M46 106l12 4M76 106l-12 4" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`,
+        happy ? `<path d="M50 128q10 12 20 0z" fill="${INK}"/>` : `<path d="M50 134q10-8 20 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`, 22)}
+      ${happy ? `<rect x="84" y="132" width="16" height="26" rx="3" fill="${INK}"/><text x="92" y="149" font-size="12" fill="#5fe08a" text-anchor="middle" font-family="Inter">${SYM}</text>` : `<path d="M30 176h10v10H30zM80 176h10v10H80z" fill="#fff"/>`}</g>`;
+    return `<rect width="200" height="200" fill="#d8d2c8"/><rect x="0" width="99" height="200" fill="#e7e0d4"/><line x1="100" y1="0" x2="100" y2="200" stroke="#111" stroke-width="3"/>${guy(-4, true)}${guy(96, false)}`;
+  },
+  // celebration: sunglasses, arms up, confetti
+  party: () => `<rect width="200" height="200" fill="#ffe3a3"/>
+    ${[[30,30,'#e8553a'],[160,40,'#3b1f4a'],[50,70,'#2aa876'],[150,90,'#e8553a'],[25,120,'#3b1f4a'],[175,140,'#2aa876'],[100,22,'#e8553a']].map(([x,y,c])=>`<rect x="${x}" y="${y}" width="8" height="14" rx="2" fill="${c}" transform="rotate(30 ${x} ${y})"/>`).join('')}
+    <path d="M50 200q4-54 50-56q46 2 50 56z" fill="#3b1f4a"/>
+    <path d="M62 160l-26-58M138 160l26-58" stroke="${SK}" stroke-width="14" stroke-linecap="round"/>
+    ${head(100, 104, `<rect x="80" y="92" width="18" height="11" rx="4" fill="${INK}"/><rect x="102" y="92" width="18" height="11" rx="4" fill="${INK}"/><path d="M98 96h4" stroke="${INK}" stroke-width="3"/>`, `<path d="M88 114q12 14 24 0z" fill="${INK}"/>`)}`,
+  // facepalm
+  palm: () => `<rect width="200" height="200" fill="#e6d6d0"/><rect y="150" width="200" height="50" fill="#c9b3aa"/>
+    <path d="M45 200q5-56 55-58q50 2 55 58z" fill="#5a6b8c"/>
+    ${head(100, 100, '', `<path d="M90 120q10-6 20 0" stroke="${INK}" stroke-width="3" fill="none" stroke-linecap="round"/>`)}
+    <path d="M150 200q2-40-20-62" stroke="${SK}" stroke-width="15" fill="none" stroke-linecap="round"/>
+    <rect x="80" y="80" width="44" height="26" rx="12" fill="${SK}" stroke="#a8744f" stroke-width="2"/><path d="M88 80v-8M98 80v-10M108 80v-10M118 80v-8" stroke="${SK}" stroke-width="7" stroke-linecap="round"/>`,
+};
+
+function shaniSvg(mood) {
+  const brow = mood === 'angry' ? 'M36 40l14 6M84 40l-14 6' : 'M38 44q8-4 14 0M68 44q8-4 14 0';
+  const mouth = mood === 'angry' ? '<path d="M48 80q12-10 24 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>' : '<path d="M50 78q10 6 20 0" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>';
+  return `<svg viewBox="0 0 120 120" aria-hidden="true"><ellipse cx="60" cy="66" rx="52" ry="12" fill="none" stroke="#9aa6c8" stroke-width="5" transform="rotate(-12 60 66)"/>
+    <circle cx="60" cy="62" r="36" fill="#2c3e73"/><path d="M28 70q32 22 64 0" fill="none" stroke="#9aa6c8" stroke-width="5" transform="rotate(-12 60 66)"/>
+    <path d="${brow}" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="46" cy="56" r="5" fill="#fff"/><circle cx="74" cy="56" r="5" fill="#fff"/><circle cx="47" cy="57" r="2.4" fill="#111"/><circle cx="73" cy="57" r="2.4" fill="#111"/>${mouth}
+    <g transform="translate(58 6)"><path d="M0 22q10-20 26-8l8-2-6 6q2 8-8 10z" fill="#1d1d1d"/><circle cx="20" cy="14" r="1.8" fill="#fff"/><path d="M30 13l7-1-6 4z" fill="#e0a400"/></g></svg>`;
+}
+const TREATS = () => C.treats;
+const tcount = { coffee: 0, meal: 0, ride: 0, delivery: 0, out: 0, shop: 0 };
+try { const sv = JSON.parse(localStorage.getItem('loanJathakam.treats') || 'null'); if (sv) Object.assign(tcount, sv); } catch {}
+let lastO = null, lastP = null;
+function renderTreats() { $('treats').innerHTML = TREATS().map(([id, en, te, price]) => `<li><span class="nm te">${te}<small>${en} · about ${SYM}${price} each</small></span>
+  <span class="step"><button type="button" data-t="${id}" data-d="-1" aria-label="One less ${en}">−</button><output id="t-${id}">0</output><button type="button" data-t="${id}" data-d="1" aria-label="One more ${en}">+</button></span></li>`).join(''); if (lastO) shaniUpdate(); else TREATS().forEach(([id]) => { const o = $('t-' + id); if (o) o.textContent = tcount[id] || 0; }); }
+renderTreats(); window.__tr = true;
+$('treats').addEventListener('click', e => {
+  const b = e.target.closest('button[data-t]'); if (!b) return;
+  tcount[b.dataset.t] = Math.max(0, Math.min(21, (tcount[b.dataset.t] || 0) + +b.dataset.d));
+  try { localStorage.setItem('loanJathakam.treats', JSON.stringify(tcount)); } catch {}
+  shaniUpdate();
+});
+function treatMonthly() { return TREATS().reduce((a, [id, , , pr]) => a + (tcount[id] || 0) * pr, 0) * 52 / 12; }
+function shaniUpdate() {
+  TREATS().forEach(([id]) => $('t-' + id).textContent = tcount[id] || 0);
+  const mon = treatMonthly(), scale = Math.min(1.6, 0.75 + mon / 400);
+  $('shaniFig').innerHTML = shaniSvg(mon > 150 ? 'angry' : 'calm');
+  $('shaniFig').firstChild.style.transform = `scale(${scale})`;
+  $('shaniSay').textContent = mon === 0 ? 'శని ప్రశాంతంగా ఉన్నాడు.' : mon > 300 ? 'శని మహా ఆనందంగా పెరుగుతున్నాడు!' : mon > 150 ? 'శని బలం పెరుగుతోంది నాయనా…' : 'శని కొంచెం కదిలాడు.';
+  $('shaniSayEn').textContent = mon === 0 ? 'Shani is calm. Add your weekly treats below.' : mon > 300 ? 'Shani is growing happily on your treats!' : mon > 150 ? 'Shani is getting stronger, my child…' : 'Shani has started to stir.';
+  if (!lastO || mon === 0) { $('tsum').innerHTML = `<p class="en" style="margin:0">Your treats will show here as ${SYM} a month, and how much sooner you'd be debt-free without them.</p>`; return; }
+  const o2 = { ...lastO, spendA: Math.max(0, lastO.spendA - mon) };
+  const p2 = plan(o2), base = lastP;
+  let line, lineEn;
+  if (isFinite(base.total) && isFinite(p2.total)) {
+    const g = base.total - p2.total;
+    if (g > 0) {
+      line = `ఈ treats నెలకి ${gbp(mon)}. మానేస్తే ${durTeN(g)} ముందే అప్పు తీరుతుంది!`;
+      lineEn = `These treats cost about ${gbp(mon)} a month (${inr(mon * lastO.fx)}). Cut them after you get a job and you're debt-free ${dur(g)} sooner.`;
+    } else {
+      line = `ఈ treats నెలకి ${gbp(mon)}. ముహూర్తం పెద్దగా మారదు, కానీ సంవత్సరానికి ${gbp(mon * 12)} దాచొచ్చు!`;
+      lineEn = `These treats cost about ${gbp(mon)} a month. Your date barely moves, but cutting them saves ${gbp(mon * 12)} a year.`;
+    }
+  } else if (!isFinite(base.total) && isFinite(p2.total)) {
+    line = `ఈ treats మానేస్తే అప్పు ${durTe(p2.total)}లో తీరుతుంది!`;
+    lineEn = `Cut these ${gbp(mon)} a month of treats and your loan actually clears, in ${dur(p2.total)}.`;
+  } else {
+    line = `ఈ treats నెలకి ${gbp(mon)}.`; lineEn = `These treats cost about ${gbp(mon)} a month. Cutting them helps, but you need bigger changes too.`;
+  }
+  $('tsum').innerHTML = `<p class="t te">${line}</p><p class="en">${lineEn}</p>`;
+}
+
+// ---------- Swamiji status cards for WhatsApp / Instagram (9:16)
+let memeList = [], memeIdx = 0, memeBlob = null;
+function buildMemes(o, p, d) {
+  const fin = isFinite(p.total), tr = C.treats || [];
+  const brand = id => ((tr.find(t => t[0] === id) || [])[2] || '').split(' / ')[0];
+  const D = {
+    n: uname(), date: fin ? monthName(d, true) : '', fin, fast: fin && p.total <= 48, slow: fin && p.total > 72,
+    total: p.total, monthInt: p.monthInt, city: C.city, tm: treatMonthly(),
+    coffee: brand('coffee') || 'Coffee', delivery: brand('delivery') || 'Food delivery'
+  };
+  return [['tathastu', D], ['news', D], ['lekha', D], ['wanted', D], ['chat', D]];
+}
+function wrap(ctx, text, maxW) {
+  const words = String(text).split(' '), lines = []; let line = '';
+  for (const w of words) { const t = line ? line + ' ' + w : w; if (ctx.measureText(t).width > maxW && line) { lines.push(line); line = w; } else line = t; }
+  if (line) lines.push(line); return lines;
+}
+// draw wrapped, centred text; returns the height it used
+function T(ctx, text, x, y, o = {}) {
+  const s0 = o.size || 48; let size = s0;
+  const fam = o.font || '"Noto Sans Telugu", Inter, sans-serif', wt = o.weight || '';
+  const setF = () => { ctx.font = `${wt} ${size}px ${fam}`; };
+  setF();
+  let lines = o.maxW ? wrap(ctx, text, o.maxW) : [String(text)];
+  while (o.maxW && o.maxLines && lines.length > o.maxLines && size > s0 * 0.55) { size -= 3; setF(); lines = wrap(ctx, text, o.maxW); }
+  ctx.textAlign = o.align || 'center'; ctx.textBaseline = 'middle';
+  const lh = size * (o.lh || 1.32);
+  lines.forEach((l, i) => {
+    const yy = y + i * lh;
+    if (o.stroke) { ctx.lineJoin = 'round'; ctx.lineWidth = o.sw || size / 7; ctx.strokeStyle = o.stroke; ctx.strokeText(l, x, yy); }
+    ctx.fillStyle = o.color || '#fff'; ctx.fillText(l, x, yy);
+  });
+  return lines.length * lh;
+}
+function rr(ctx, x, y, w, h, r) { ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x, y, w, h, r); else ctx.rect(x, y, w, h); }
+function svgImg(markup) {
+  return new Promise(res => { const im = new Image(); im.onload = () => res(im); im.onerror = () => res(null); im.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(markup); });
+}
+function swamiCard(mood) {
+  const el = document.querySelector('#bigSw svg'); if (!el) return Promise.resolve(null);
+  const css = '.e-shut,.e-shock,.smile,.sweat,.rhand-bless{display:none}' + ({
+    happy: '.e-open,.rhand-calc,.mouth{display:none}.e-shut,.rhand-bless,.smile{display:inline}',
+    shock: '.e-open{display:none}.e-shock,.sweat{display:inline}',
+    calm: '.mouth{transform:translate(0px,117.6px) scale(1,.3)}'
+  }[mood] || '');
+  let m = el.outerHTML.replace(/class="bsw"/, '');
+  if (!/xmlns=/.test(m)) m = m.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+  m = m.replace('<defs>', `<style>${css}</style><defs>`);
+  return svgImg(m);
+}
+const SW_R = 330 / 320; // Swamiji drawing height / width
+function drawSwami(ctx, im, cx, bottom, w) { if (im) ctx.drawImage(im, cx - w / 2, bottom - w * SW_R, w, w * SW_R); }
+function footPill(ctx, W, H, dark) {
+  const bw = 820, bx = (W - bw) / 2, by = H - 210;
+  const g = ctx.createLinearGradient(0, by, 0, by + 120); g.addColorStop(0, '#ffe08a'); g.addColorStop(1, '#d69a1d');
+  ctx.fillStyle = g; rr(ctx, bx, by, bw, 120, 60); ctx.fill();
+  T(ctx, 'నీ loan జాతకం కూడా చూడు 👉', W / 2, by + 42, { size: 38, weight: 700, color: '#2a1405' });
+  T(ctx, 'loan-swamiji-three.vercel.app', W / 2, by + 88, { size: 34, weight: 600, font: 'Inter, sans-serif', color: '#2a1405' });
+  T(ctx, 'Swamiji is a joke. The maths is real.', W / 2, H - 50, { size: 26, font: 'Inter, sans-serif', color: dark ? 'rgba(255,255,255,.55)' : 'rgba(60,30,10,.6)' });
+}
+function rays(ctx, cx, cy, n, r, col) {
+  ctx.save(); ctx.translate(cx, cy); ctx.fillStyle = col;
+  for (let i = 0; i < n; i++) { ctx.rotate(Math.PI * 2 / n); if (i % 2) continue; ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-r * 0.09, -r); ctx.lineTo(r * 0.09, -r); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+}
+function sparkles(ctx, W, H, k) {
+  for (let i = 0; i < k; i++) { const x = (Math.sin(i * 91.7) * .5 + .5) * W, y = (Math.cos(i * 37.3) * .5 + .5) * H * .8, r = 2 + (i % 4); ctx.fillStyle = `rgba(255,217,138,${.35 + (i % 3) * .2})`; ctx.beginPath(); ctx.arc(x, y, r, 0, Math.PI * 2); ctx.fill(); }
+}
+
+const CARDS = {
+  // 1. Divya darshanam: Swamiji blesses your debt-free date
+  async tathastu(ctx, W, H, D) {
+    const bg = ctx.createRadialGradient(W / 2, 900, 50, W / 2, 900, 1300); bg.addColorStop(0, '#4a2468'); bg.addColorStop(.5, '#1a0d2b'); bg.addColorStop(1, '#050208');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    rays(ctx, W / 2, 860, 36, 1400, 'rgba(255,200,90,.07)');
+    const halo = ctx.createRadialGradient(W / 2, 760, 20, W / 2, 760, 460); halo.addColorStop(0, 'rgba(255,214,110,.55)'); halo.addColorStop(1, 'rgba(255,214,110,0)');
+    ctx.fillStyle = halo; ctx.fillRect(0, 200, W, 1100); sparkles(ctx, W, H, 60);
+    T(ctx, 'LOAN SWAMIJI PRESENTS', W / 2, 120, { size: 34, font: 'Cinzel, Georgia, serif', weight: 700, color: '#d8b25a' });
+    T(ctx, D.fin ? 'దివ్య దర్శనం' : 'అత్యవసర దర్శనం', W / 2, 225, { size: 96, font: 'Ramabhadra, "Noto Sans Telugu", sans-serif', color: '#ffd36b' });
+    drawSwami(ctx, await swamiCard(D.fin ? 'happy' : 'shock'), W / 2, 1230, 840);
+    const g = ctx.createLinearGradient(0, 1300, 0, 1460); g.addColorStop(0, '#fff3c4'); g.addColorStop(.5, '#f5c04a'); g.addColorStop(1, '#b07514');
+    T(ctx, D.fin ? 'తథాస్తు!' : 'హరి హరి!', W / 2, 1360, { size: 170, font: 'Ramabhadra, "Noto Sans Telugu", sans-serif', color: g, stroke: '#2a1405', sw: 14 });
+    const who = D.n || 'నాయనా';
+    const hh = T(ctx, D.fin ? `${who}, నీ loan ${D.date} కి clear!` : `${who}, ఈ జాతకానికి దేవుడే దిక్కు 🙏`, W / 2, 1515, { size: 56, weight: 700, maxW: 940, maxLines: 2 });
+    T(ctx, D.fin ? `Swamiji blessed: debt-free by ${D.date} ✨` : 'Swamiji says: this loan needs a miracle', W / 2, 1515 + hh + 10, { size: 34, font: 'Inter, sans-serif', color: '#cdbfe0' });
+    footPill(ctx, W, H, true);
+  },
+  // 2. Breaking news on Swamiji TV
+  async news(ctx, W, H, D) {
+    ctx.fillStyle = '#071433'; ctx.fillRect(0, 0, W, H);
+    const st = ctx.createLinearGradient(0, 230, 0, 1180); st.addColorStop(0, '#163a8a'); st.addColorStop(1, '#0a1c4a');
+    ctx.fillStyle = st; ctx.fillRect(0, 230, W, 950);
+    ctx.strokeStyle = 'rgba(120,170,255,.12)'; ctx.lineWidth = 2;
+    for (let x = 0; x <= W; x += 90) { ctx.beginPath(); ctx.moveTo(x, 230); ctx.lineTo(x, 1180); ctx.stroke(); }
+    for (let y = 230; y <= 1180; y += 90) { ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); }
+    // logo + live
+    const lg = ctx.createLinearGradient(0, 60, 0, 170); lg.addColorStop(0, '#ffe08a'); lg.addColorStop(1, '#d69a1d');
+    ctx.fillStyle = lg; rr(ctx, 50, 60, 400, 110, 18); ctx.fill();
+    T(ctx, 'SWAMIJI TV', 250, 117, { size: 58, weight: 900, font: 'Inter, sans-serif', color: '#2a1405' });
+    ctx.fillStyle = '#e1062c'; rr(ctx, W - 270, 80, 220, 74, 37); ctx.fill();
+    ctx.fillStyle = '#fff'; ctx.beginPath(); ctx.arc(W - 228, 117, 12, 0, Math.PI * 2); ctx.fill();
+    T(ctx, 'LIVE', W - 140, 119, { size: 44, weight: 900, font: 'Inter, sans-serif' });
+    drawSwami(ctx, await swamiCard(D.fast ? 'happy' : 'shock'), W / 2, 1180, 820);
+    // breaking bar
+    ctx.save(); ctx.fillStyle = '#e1062c'; ctx.fillRect(0, 1180, W, 110);
+    ctx.fillStyle = '#fff'; ctx.font = 'italic 900 70px Inter, sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('BREAKING NEWS', W / 2, 1238); ctx.restore();
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 1290, W, 280);
+    const who = D.n || 'ఈ student';
+    const head = !D.fin ? 'ఈ జాతకం చూసి Swamiji సన్యాసం వదిలేశారు!' : D.fast ? `${who} loan ${D.date} కే clear! బ్యాంక్ షాక్!` : `${who} EMI లెక్క చూసి Swamiji కి గుండె జారింది!`;
+    T(ctx, head, W / 2, 1370, { size: 64, weight: 800, color: '#0a1c4a', maxW: 980, maxLines: 2, lh: 1.25 });
+    const en = !D.fin ? 'Loan Swamiji quits after seeing the numbers' : D.fast ? `Bank in shock: ${D.n || 'student'} debt-free by ${D.date}` : `Swamiji stunned: loan runs till ${D.date}`;
+    T(ctx, en, W / 2, 1520, { size: 34, weight: 600, font: 'Inter, sans-serif', color: '#e1062c', maxW: 980, maxLines: 1 });
+    // ticker
+    ctx.fillStyle = '#f5c04a'; ctx.fillRect(0, 1570, W, 80);
+    T(ctx, `• నెలకి ${inr(D.monthInt)} వడ్డీ • ${D.coffee} ban • అమ్మ worried • ${D.city} rent పెరిగింది •`, 20, 1612, { size: 34, weight: 700, color: '#2a1405', align: 'left' });
+    footPill(ctx, W, H, true);
+  },
+  // 3. Wedding card parody: you and your loan are getting divorced
+  async lekha(ctx, W, H, D) {
+    ctx.fillStyle = '#fff3d1'; ctx.fillRect(0, 0, W, H);
+    ctx.strokeStyle = '#8b0f1f'; ctx.lineWidth = 14; ctx.strokeRect(36, 36, W - 72, H - 72);
+    ctx.strokeStyle = '#d69a1d'; ctx.lineWidth = 4; ctx.strokeRect(64, 64, W - 128, H - 128);
+    // corner mango leaves + marigolds
+    [[90, 90], [W - 90, 90], [90, H - 90], [W - 90, H - 90]].forEach(([x, y]) => { ctx.fillStyle = '#2e7d32'; ctx.beginPath(); ctx.ellipse(x, y, 16, 40, Math.PI / 4 * (x < W / 2 === y < H / 2 ? 1 : -1), 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#ff9f1c'; ctx.beginPath(); ctx.arc(x, y, 18, 0, Math.PI * 2); ctx.fill(); ctx.fillStyle = '#ffcf3a'; ctx.beginPath(); ctx.arc(x, y, 9, 0, Math.PI * 2); ctx.fill(); });
+    for (let x = 140; x < W - 120; x += 64) { ctx.fillStyle = x % 128 ? '#ff9f1c' : '#ffcf3a'; ctx.beginPath(); ctx.arc(x, 110 + Math.sin(x / 60) * 6, 13, 0, Math.PI * 2); ctx.fill(); }
+    T(ctx, '|| శ్రీ లోన్ స్వామి కృప ||', W / 2, 190, { size: 40, weight: 700, color: '#8b0f1f' });
+    T(ctx, 'శుభలేఖ', W / 2, 300, { size: 130, font: 'Ramabhadra, "Noto Sans Telugu", sans-serif', color: '#c8102e' });
+    T(ctx, 'మీ అందరికీ ఆహ్వానం!', W / 2, 420, { size: 46, weight: 600, color: '#5a2d17' });
+    T(ctx, D.n || 'మా పిల్లలు', W / 2, 540, { size: 86, font: 'Ramabhadra, "Noto Sans Telugu", sans-serif', color: '#8b0f1f', maxW: 900, maxLines: 1 });
+    T(ctx, '💔', W / 2, 640, { size: 80 });
+    T(ctx, 'Education Loan', W / 2, 740, { size: 80, font: 'Cinzel, Georgia, serif', weight: 800, color: '#8b0f1f' });
+    T(ctx, 'వీరిద్దరి విడాకుల ముహూర్తం', W / 2, 865, { size: 56, weight: 700, color: '#5a2d17' });
+    ctx.fillStyle = '#8b0f1f'; rr(ctx, 170, 925, W - 340, 150, 24); ctx.fill();
+    ctx.strokeStyle = '#f5c04a'; ctx.lineWidth = 4; rr(ctx, 182, 937, W - 364, 126, 18); ctx.stroke();
+    T(ctx, D.fin ? D.date : 'ఇంకా దొరకలేదు 😭', W / 2, 1002, { size: D.fin ? 80 : 62, weight: 800, font: D.fin ? 'Inter, sans-serif' : undefined, color: '#ffe08a' });
+    const rows = [['వేదిక', `${D.city} లోని అద్దె గది`], ['విందు', 'Maggi & Chai ☕'], ['ఆశీస్సులు', 'Loan Swamiji 🙏']];
+    rows.forEach(([k, v], i) => { const y = 1150 + i * 78; T(ctx, `${k}:`, 140, y, { size: 44, weight: 700, color: '#8b0f1f', align: 'left' }); T(ctx, v, 390, y, { size: 44, weight: 600, color: '#3a1d0f', align: 'left' }); });
+    T(ctx, 'Gifts వద్దు, EMI కట్టండి చాలు 😌', 140, 1395, { size: 40, weight: 600, color: '#5a2d17', align: 'left' });
+    drawSwami(ctx, await swamiCard('happy'), W - 210, 1640, 330);
+    T(ctx, `You're invited: ${D.n || 'me'} & my loan are splitting up${D.fin ? ', ' + D.date : ''}`, 120, 1500, { size: 30, font: 'Inter, sans-serif', color: '#8a6a55', align: 'left', maxW: 560, maxLines: 2 });
+    footPill(ctx, W, H, false);
+  },
+  // 4. Wanted poster for Shani (your treats)
+  async wanted(ctx, W, H, D) {
+    const bg = ctx.createRadialGradient(W / 2, H / 2, 200, W / 2, H / 2, 1200); bg.addColorStop(0, '#f1dcaa'); bg.addColorStop(1, '#a8803f');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    for (let i = 0; i < 400; i++) { ctx.fillStyle = `rgba(90,50,10,${(i % 5) * .02})`; ctx.fillRect((i * 263) % W, (i * 977) % H, 3, 3); }
+    T(ctx, 'WANTED', W / 2, 190, { size: 190, font: 'Cinzel, Georgia, serif', weight: 800, color: '#3b1f0b' });
+    T(ctx, 'DEAD OR ALIVE · బతికున్నా చచ్చినా', W / 2, 320, { size: 38, weight: 700, color: '#5a2d17' });
+    ctx.fillStyle = '#2b1a0c'; ctx.fillRect(210, 380, W - 420, 620); ctx.fillStyle = '#1a1030'; ctx.fillRect(226, 396, W - 452, 588);
+    const sh = await svgImg(shaniSvg('angry').replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" '));
+    if (sh) ctx.drawImage(sh, W / 2 - 280, 410, 560, 560);
+    T(ctx, 'శని గ్రహం', W / 2, 1090, { size: 100, font: 'Ramabhadra, "Noto Sans Telugu", sans-serif', color: '#3b1f0b' });
+    T(ctx, `Alias: ${D.coffee}, ${D.delivery}`, W / 2, 1185, { size: 40, weight: 700, font: 'Inter, "Noto Sans Telugu", sans-serif', color: '#5a2d17', maxW: 920, maxLines: 1 });
+    const crime = D.tm > 0 ? `నేరం: ${D.n || 'మా student'} దగ్గర నెలకి ${gbp(D.tm)} దోచుకుంటున్నాడు` : `నేరం: ${D.n || 'మా student'} జీతాన్ని ${D.coffee} లో కరిగిస్తున్నాడు`;
+    T(ctx, crime, W / 2, 1290, { size: 46, weight: 700, color: '#3b1f0b', maxW: 900, maxLines: 2 });
+    ctx.strokeStyle = '#3b1f0b'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(160, 1410); ctx.lineTo(W - 160, 1410); ctx.stroke();
+    T(ctx, 'REWARD', W / 2, 1480, { size: 70, font: 'Cinzel, Georgia, serif', weight: 800, color: '#8b0f1f' });
+    T(ctx, D.tm > 0 ? `ఏటా ${gbp(D.tm * 12)} మిగులుతుంది` : 'అప్పు ముందే తీరుతుంది', W / 2, 1572, { size: 56, weight: 800, color: '#3b1f0b' });
+    T(ctx, '— Loan Swamiji, పట్టిస్తే పుణ్యం', W / 2, 1650, { size: 34, weight: 600, color: '#5a2d17' });
+    footPill(ctx, W, H, false);
+  },
+  // 5. Amma's WhatsApp chat with Swamiji
+  async chat(ctx, W, H, D) {
+    ctx.fillStyle = '#0b141a'; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(255,255,255,.025)'; for (let i = 0; i < 160; i++) { ctx.beginPath(); ctx.arc((i * 211) % W, 220 + (i * 677) % (H - 420), 10 + (i % 3) * 6, 0, Math.PI * 2); ctx.fill(); }
+    ctx.fillStyle = '#1f2c34'; ctx.fillRect(0, 0, W, 200);
+    const av = await swamiCard('calm');
+    ctx.save(); ctx.beginPath(); ctx.arc(140, 110, 62, 0, Math.PI * 2); ctx.fillStyle = '#2a1d3b'; ctx.fill(); ctx.clip(); if (av) ctx.drawImage(av, 140 - 120, 110 - 70, 240, 240 * SW_R); ctx.restore();
+    T(ctx, 'Loan Swamiji 🔮', 230, 92, { size: 46, weight: 700, color: '#e9edef', align: 'left' });
+    T(ctx, 'online', 230, 145, { size: 32, font: 'Inter, sans-serif', color: '#8696a0', align: 'left' });
+    const who = D.n ? `మా ${D.n}` : 'మా పిల్లాడి';
+    const msgs = D.fin ? [
+      ['in', `స్వామీజీ, ${who} loan ఎప్పుడు తీరుతుంది? 🙏`, 'Amma'],
+      ['out', `${D.date} అమ్మా. జాతకం చూశాను 🔮`],
+      ['in', 'అప్పటిదాకా పెళ్ళి సంబంధాలు?? 😟', 'Amma'],
+      ['out', 'ముందు EMI, తర్వాత మేళం 😌'],
+      ['in', D.slow ? 'అంత late ఆ?! 😱' : 'హమ్మయ్య! పాయసం చేస్తా 😍', 'Amma'],
+      ['out', D.slow ? `${D.coffee} మానేయమను. అంతే పరిహారం ☕❌` : 'ప్రసాదం నాకు కూడా పంపు అమ్మా 🙏'],
+    ] : [
+      ['in', `స్వామీజీ, ${who} loan ఎప్పుడు తీరుతుంది? 🙏`, 'Amma'],
+      ['out', 'అమ్మా… కూర్చో ముందు 😶'],
+      ['in', 'ఏమైంది స్వామీ?! 😟', 'Amma'],
+      ['out', 'ఈ జాతకంలో loan తీరదు. జీతం పెంచాలి, ఖర్చు తగ్గించాలి 😭'],
+      ['in', 'ఇప్పుడే phone చేసి తిడతా 😡📞', 'Amma'],
+    ];
+    let y = 290;
+    ctx.textBaseline = 'middle';
+    for (const [side, text, name] of msgs) {
+      ctx.font = '600 50px "Noto Sans Telugu", Inter, sans-serif';
+      const lines = wrap(ctx, text, 700), lh = 68, w = Math.max(...lines.map(l => ctx.measureText(l).width)) + 60, h = lines.length * lh + (name ? 90 : 50);
+      const x = side === 'in' ? 50 : W - 50 - w;
+      ctx.fillStyle = side === 'in' ? '#202c33' : '#005c4b'; rr(ctx, x, y, w, h, 26); ctx.fill();
+      let ty = y + 40;
+      if (name) { T(ctx, name, x + 30, ty, { size: 32, weight: 700, color: '#ff8fab', align: 'left' }); ty += 50; }
+      lines.forEach((l, i) => T(ctx, l, x + 30, ty + i * lh, { size: 50, weight: 600, color: '#e9edef', align: 'left' }));
+      T(ctx, side === 'in' ? '9:41' : '9:42 ✓✓', x + w - 24, y + h - 22, { size: 24, font: 'Inter, sans-serif', color: side === 'in' ? '#8696a0' : '#53bdeb', align: 'right' });
+      y += h + 44;
+    }
+    footPill(ctx, W, H, true);
+  },
+};
+async function drawMeme() {
+  if (!memeList.length) return;
+  const [kind, D] = memeList[memeIdx % memeList.length];
+  try { await Promise.all([document.fonts.load('80px Ramabhadra'), document.fonts.load('600 40px "Noto Sans Telugu"'), document.fonts.load('700 40px "Noto Sans Telugu"'), document.fonts.load('700 40px Inter'), document.fonts.load('800 40px Cinzel')]); } catch {}
+  const W = 1080, H = 1920, c = document.createElement('canvas'); c.width = W; c.height = H;
+  const ctx = c.getContext('2d');
+  try { await CARDS[kind](ctx, W, H, D); } catch (e) { console.warn(e); }
+  const mc = $('memeCount'); if (mc) mc.textContent = `${memeIdx % memeList.length + 1} / ${memeList.length}`;
+  let url = '';
+  try { url = c.toDataURL('image/png'); } catch {}
+  if (url) { $('memeImg').src = url; $('saveMeme').href = url; }
+  try { memeBlob = await new Promise(r => c.toBlob(r, 'image/png')); } catch { memeBlob = null; }
+}
+$('nextMeme').addEventListener('click', () => { memeIdx++; drawMeme(); });
+$('shareMeme').addEventListener('click', async () => {
+  try {
+    const file = memeBlob && new File([memeBlob], 'loan-jathakam.png', { type: 'image/png' });
+    if (file && navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], text: shareText }); return; }
+    if (navigator.share) { await navigator.share({ text: shareText }); return; }
+    throw 0;
+  } catch (e) { if (e && e.name === 'AbortError') return; $('copied').textContent = 'Sharing isn\'t available here. Long-press the image to save it, then add it to your status.'; }
+});
+
+// Visit counter (GoatCounter: free, no cookies, no personal data)
+const GC_CODE = 'loanjathakam';   // your GoatCounter code: https://loanjathakam.goatcounter.com
+const SHOW_FROM = 50;            // hide the counter until there are at least this many visits
+(function () {
+  if (!/^https?:/.test(location.protocol)) return;
+  try {
+    const sc = document.createElement('script');
+    sc.async = true; sc.src = 'https://gc.zgo.at/count.js';
+    sc.dataset.goatcounter = `https://${GC_CODE}.goatcounter.com/count`;
+    document.head.appendChild(sc);
+    fetch(`https://${GC_CODE}.goatcounter.com/counter/TOTAL.json`)
+      .then(r => r.ok ? r.json() : null)
+      .then(d => {
+        const n = d ? parseInt(String(d.count).replace(/\D/g, ''), 10) : 0;
+        if (!(n >= SHOW_FROM)) return;
+        const t = n.toLocaleString('en-IN');
+        document.querySelectorAll('.seen').forEach(el => {
+          el.innerHTML = `<span>👀 ఇప్పటికి <b>${t}</b> సార్లు జాతకం చూశారు</span><span class="en">${t} visits so far</span>`;
+          el.hidden = false;
+        });
+      }).catch(() => {});
+  } catch {}
+})();
+let countedRead = false;
+function countRead() {
+  if (countedRead) return; countedRead = true;
+  try { window.goatcounter && window.goatcounter.count && window.goatcounter.count({ path: 'jathakam-read-' + country(), title: 'Jathakam read (' + country() + ')', event: true }); } catch {}
+}
+
+let shareText = '';
+function result() {
+  const o = { done: isDone(), loan: get('loan'), rate: get('interest'), fx: get('fx') || 1, months: get('months'), pt: get('pt'), spendS: get('spendS'), salary: get('salary'), spendA: get('spendA') };
+  const p = plan(o);
+  const d = new Date(); d.setMonth(d.getMonth() + (isFinite(p.total) ? p.total : 0));
+  const mood = !isFinite(p.m) ? 'shock' : p.total <= 48 ? 'happy' : p.total > 84 || p.save < 0 ? 'shock' : 'calm';
+  $('swR').innerHTML = swami(mood).replace('<svg ', '<svg class="swami" ');
+  setMood(mood === 'shock' ? 'shock' : 'happy');
+  if (calcTxt()) calcTxt().textContent = isFinite(p.total) ? d.toLocaleDateString('en-GB', { month: 'short' }) + String(d.getFullYear()).slice(2) : 'ERR';
+
+  const nm = uname() ? uname() + ', ' : '';
+  $('rHead').textContent = nm + (!isFinite(p.m) ? 'అయ్యో నాయనా… ఈ జాతకంలో అప్పు తీరదు!' : p.total <= 48 ? 'శుభం! నీ జాతకం బాగుంది.' : 'ఓపిక పట్టు, ముహూర్తం ఉంది.');
+  $('rHeadEn').textContent = (uname() ? uname() + ', ' : '') + (!isFinite(p.m) ? 'Oh my child… with these numbers, the loan never clears!' : p.total <= 48 ? 'Auspicious! Your stars look good.' : 'Be patient. Your muhurtham is coming.');
+
+  // Rasi chakra: South Indian chart, houses clockwise from Pisces at top left
+  const POS = [[1, 1], [1, 2], [1, 3], [1, 4], [2, 4], [3, 4], [4, 4], [4, 3], [4, 2], [4, 1], [3, 1], [2, 1]];
+  const RASI = ['మీనం', 'మేషం', 'వృషభం', 'మిథునం', 'కర్కాటకం', 'సింహం', 'కన్య', 'తుల', 'వృశ్చికం', 'ధనుస్సు', 'మకరం', 'కుంభం'];
+  const H = [
+    ['రాహు', lakh(o.loan), o.done ? 'మిగిలిన అప్పు' : 'అప్పు'],
+    ['లగ్నం', C.city, 'నీ ఊరు'],
+    ['కేతు', o.rate + '%', 'వడ్డీ'],
+    ['సూర్య', SYM + '1=₹' + o.fx, 'రేటు'],
+    ['కుజ', inr(p.monthInt), 'నెల వడ్డీ'],
+    ['చంద్ర', o.done ? 'పూర్తి' : o.months + ' mo', 'చదువు'],
+    ['గురు', gbp(o.salary), 'నెల జీతం'],
+    ['శుక్ర', gbp(Math.max(0, p.saveA)), 'నెల పొదుపు'],
+    ['శని', gbp(o.done ? o.spendA : o.spendS), 'నెల ఖర్చు'],
+    ['బుధ', o.done ? '—' : gbp(o.pt), 'Part-time/వారం'],
+    ['', '', ''],
+    ['', '', ''],
+  ];
+  $('chakra').innerHTML = H.map(([pl, v, l], i) => `<div class="h" style="grid-row:${POS[i][0]};grid-column:${POS[i][1]}"><span class="r">${RASI[i]}</span>${pl ? `<span class="p">${pl}</span><span class="v">${v}<small>${l}</small></span>` : ''}</div>`).join('')
+    + `<div class="mid"><span class="k te">అప్పు తీరే ముహూర్తం</span><span class="big">${isFinite(p.total) ? monthName(d) : '???'}</span><span class="d">${isFinite(p.total) ? dur(p.total) + ' from today' : 'Not with these numbers'}</span></div>`;
+
+  // Dasha timeline
+  if (isFinite(p.total) && p.total > 0) {
+    const st = p.months / p.total * 100;
+    $('dasha').innerHTML = (p.months ? `<span class="st" style="width:${st}%">చదువు</span>` : '') + `<span class="rp" style="width:${100 - st}%">అప్పు తీర్చే దశ · ${dur(p.m)}</span>`;
+    $('dl').innerHTML = `<span>Today</span><span>${monthName(d)}</span>`;
+  } else {
+    $('dasha').innerHTML = `<span class="rp" style="width:100%">శని మహాదశ · never ends</span>`;
+    $('dl').innerHTML = '';
+  }
+
+  // Predictions
+  const pr = [];
+  const daily = p.monthInt / 30;
+  pr.push(['', 'కుజ దోషం', `కుజుడు రోజూ ${inr(daily)} వడ్డీ వసూలు చేస్తున్నాడు.`, `Mars collects ${inr(daily)} of interest from you every single day.`]);
+  if (!o.done) {
+    if (p.save < 0) pr.push(['bad', 'శని దోషం', `${C.city} rent నీ part-time జీతాన్ని మింగేస్తోంది. నెలకి ${gbp(p.save)} ఇంటి నుంచి కావాలి.`, `Rent is eating your part-time pay. You'll need ${gbp(p.save)} a month from home.`]);
+    else pr.push(['good', 'బుధ బలం', `చదువుతూనే నెలకి ${gbp(p.save)} దాచగలవు. కోర్సు అయ్యేసరికి అప్పు ${lakh(p.after)}.`, `You can save ${gbp(p.save)} a month while studying. Loan when the course ends: ${lakh(p.after)}.`]);
+  }
+  if (!isFinite(p.m)) pr.push(['bad', 'రాహు మహాదశ', `నెలకి ${gbp(Math.max(0, p.saveA))} పొదుపు, వడ్డీకి కూడా సరిపోదు. అప్పు పెరుగుతూనే ఉంటుంది.`, `Saving ${gbp(Math.max(0, p.saveA))} a month doesn't even cover the interest. The loan keeps growing.`]);
+  else if (p.total <= 48) pr.push(['good', 'గురు బలం', `${durTe(p.total)}లో అప్పు తీరుతుంది. ఇక పెళ్ళి సంబంధాలు చూడొచ్చు అని అమ్మకి చెప్పు.`, `Debt-free in ${dur(p.total)}. Tell Amma she can start looking at marriage proposals.`]);
+  else if (p.total <= 84) pr.push(['', 'శుక్ర యోగం', `నెలకి ${gbp(p.saveA)} పంపితే ${durTe(p.total)}లో విముక్తి. ఓపిక కావాలి నాయనా.`, `Send ${gbp(p.saveA)} a month and you're free in ${dur(p.total)}. Patience, my child.`]);
+  else pr.push(['bad', 'శని మహాదశ', `${durTeN(p.total)} EMI. పరిహారాలు తప్పకుండా చూడు.`, `${dur(p.total)} of EMIs. You must look at the remedies below.`]);
+  if (o.salary >= 3500) pr.push(['good', 'ధన యోగం', 'ఈ సంక్రాంతికి ఇంటికి flight ticket నువ్వే తీయాలి.', 'Big salary. You\'re buying the flight home for Sankranti this year.']);
+  $('pred').innerHTML = pr.map(([c, tag, te, en]) => `<li class="${c}"><span class="tag te">${tag}</span><p class="t te">${te}</p><p class="en">${en}</p></li>`).join('');
+
+  // Remedies: each one is the real plan recalculated with one change
+  const rem = [];
+  const gain = (q) => { const n = plan({ ...o, ...q }); return isFinite(p.total) && isFinite(n.total) ? p.total - n.total : isFinite(n.total) ? 'fix' : 0; };
+  const fmtGain = g => g === 'fix' ? 'This alone makes the loan clearable' : g > 0 ? `Debt-free ${dur(g)} sooner` : '';
+  const g1 = gain({ spendA: Math.max(0, o.spendA - 100) });
+  if (g1) rem.push([`వారానికి రెండుసార్లు బయట తినడం మానెయ్ (నెలకి ${gbp(100)} ఆదా).`, `Skip eating out twice a week, saving ${gbp(100)} a month after you get a job.`, fmtGain(g1)]);
+  const ptCap = C.hrs * C.wage; if (!o.done && o.pt < ptCap - 1) { const g2 = gain({ pt: Math.min(ptCap, o.pt + 4 * C.wage) }); if (g2) rem.push([`Part-time లో వారానికి ఇంకో 4 గంటలు పని చెయ్ (${C.hrs} గంటల లిమిట్ లోపే).`, `Work 4 more hours a week part-time, still within the ${C.hrs}-hour weekly limit.`, fmtGain(g2)]); }
+  if (isFinite(p.m) && p.m > 0) { const g3 = gain({ loan: Math.max(0, o.loan - 100000) }); if (g3) rem.push([o.done ? 'ఒక్కసారి ₹1 లక్ష ముందుగా కట్టు (prepayment).' : 'అమ్మానాన్న ముందుగా ₹1 లక్ష కడితే.', o.done ? 'Prepay ₹1 lakh in one go. Most public sector banks allow this free.' : 'If family pays ₹1 lakh upfront towards the loan.', fmtGain(g3)]); }
+  const g4 = gain({ salary: o.salary + 200 });
+  if (g4) rem.push([`జీతం ${gbp(200)} పెరిగేలా ఒక certification చెయ్.`, `Get a certification or switch jobs for ${gbp(200)} more a month.`, fmtGain(g4)]);
+  if (!isFinite(p.m)) {
+    const n = 120, k = Math.pow(1 + p.rm, n), emi = p.rm ? p.after * p.rm * k / (k - 1) : p.after / n;
+    rem.unshift([`10 సంవత్సరాల్లో అప్పు తీరాలంటే నెలకి ${gbp(emi / o.fx)} పొదుపు చెయ్యాలి.`, `To clear it in 10 years, you need to save ${gbp(emi / o.fx)} (${inr(emi)}) a month. Right now you save ${gbp(Math.max(0, p.saveA))}.`, `Gap: ${gbp(emi / o.fx - Math.max(0, p.saveA))} a month`]);
+  }
+  rem.push(['అమ్మకి రోజూ ఫోన్ చెయ్.', 'Call Amma every day. It won\'t change the maths, but it\'s good for the heart.', 'Priceless']);
+  $('rem').innerHTML = rem.map(([te, en, g]) => `<li><p class="t te">${te}</p><p class="en">${en}</p><span class="gain">${g}</span></li>`).join('');
+
+
+  // Life after the loan
+  if (isFinite(p.total) && p.saveA > 0) {
+    const days = Math.max(0, Math.round((d - new Date()) / 864e5));
+    const yearGBP = p.saveA * 12, flights = p.saveA / C.flight, deposit5 = yearGBP * 5;
+    const interestPaid = p.monthInt * p.months + (p.m * p.pay - p.after);
+    const biryani = Math.max(0, interestPaid) / 300;
+    const perks = [
+      ['plane', flights >= 1 ? `ప్రతి నెలా ఇంటికి ${flights >= 2 ? Math.floor(flights) + ' flights' : 'ఒక flight'}!` : `ప్రతి ${Math.ceil(1 / flights)} నెలలకి ఇంటికి ఒక flight.`,
+        flights >= 1 ? `${gbp(p.saveA)} a month buys ${Math.floor(flights)} return flight${flights >= 2 ? 's' : ''} home every month, at about ${gbp(C.flight)} each.` : `Your ${gbp(p.saveA)} a month adds up to a ${gbp(C.flight)} flight home every ${Math.ceil(1 / flights)} months.`],
+      ['gift', `అమ్మానాన్నలకి సంవత్సరానికి ${lakh(yearGBP * o.fx)}.`, `That's ${lakh(yearGBP * o.fx)} a year you could send to Amma and Nanna instead of the bank.`],
+      ['home', `ఇంకో 5 సంవత్సరాలు దాచితే ${gbp(deposit5)}: ఇంటి deposit!`, `Keep saving the same for 5 more years and you'll have ${gbp(deposit5)}, a real house deposit.`],
+      ['plate', `నువ్వు కట్టే వడ్డీ = ${Math.round(biryani).toLocaleString('en-IN')} హైదరాబాద్ బిర్యానీలు.`, `The interest you'll pay in total, ${lakh(Math.max(0, interestPaid))}, is about ${Math.round(biryani).toLocaleString('en-IN')} plates of Hyderabadi biryani at ₹300 each. Remedies below save some.`],
+    ];
+    $('life').innerHTML = `<div class="free"><span class="n">${days.toLocaleString('en-GB')}</span><span class="te">రోజుల్లో స్వేచ్ఛ!</span><p class="en" style="margin:2px 0 0">days until you're free, on ${monthName(d, true)}. After that, ${gbp(p.saveA)} a month is all yours.</p></div>
+      <ul class="perks">${perks.map(([ic, te, en]) => `<li>${ICONS[ic]}<div><p class="t te">${te}</p><p class="en">${en}</p></div></li>`).join('')}</ul>`;
+  } else {
+    $('life').innerHTML = `<p class="te" style="margin:0;font-weight:600">ముందు ముహూర్తం దొరకాలి నాయనా.</p><p class="en" style="margin:2px 0 0">First we need a muhurtham. Try the remedies below, then come back to see your life after the loan.</p>`;
+  }
+
+  saveAnswers(); countRead();
+  bell();
+  setTimeout(() => sayAloud(`${$('rHead').textContent} అప్పు తీరే ముహూర్తం, ${isFinite(p.total) ? monthName(d, true) : 'ఇంకా దొరకలేదు'}.`, `${$('rHeadEn').textContent} Your debt-free muhurtham: ${isFinite(p.total) ? monthName(d, true) : 'not yet'}.`, document.querySelector('.screen[data-s="6"]')), 700);
+  lastO = o; lastP = p; shaniUpdate();
+  memeList = buildMemes(o, p, d); memeIdx = 0; drawMeme();
+
+  shareText = isFinite(p.total)
+    ? `🔮 My Loan Jathakam: Loan Swamiji says I'll be debt-free by ${monthName(d, true)} (${dur(p.total)}). Check your muhurtham: https://loan-swamiji-three.vercel.app`
+    : `🔮 My Loan Jathakam: Loan Swamiji says "అయ్యో నాయనా…" 😅 Check yours: https://loan-swamiji-three.vercel.app`;
+  $('wa').href = 'https://wa.me/?text=' + encodeURIComponent(shareText);
+  $('copied').textContent = '';
+}
+$('copy').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText(shareText); $('copied').textContent = 'Copied. Paste it anywhere!'; }
+  catch { $('copied').textContent = shareText; }
+});
+// ---------- Loader, title gate, decorations
+(function () {
+  const NS = 'http://www.w3.org/2000/svg';
+  // rasi mandala
+  const RS = ['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];
+  let m = '<g fill="none" stroke="#f5c04a" stroke-opacity=".5"><circle r="150" stroke-width="1"/><circle r="138" stroke-width=".6" stroke-dasharray="2 4"/><circle r="104" stroke-width="1"/><circle r="64" stroke-width=".8"/><circle r="30" stroke-width=".6"/>';
+  for (let i = 0; i < 12; i++) { const a = i * Math.PI / 6; m += `<path d="M${(64 * Math.cos(a)).toFixed(1)} ${(64 * Math.sin(a)).toFixed(1)}L${(150 * Math.cos(a)).toFixed(1)} ${(150 * Math.sin(a)).toFixed(1)}" stroke-width=".6"/>`; }
+  for (let i = 0; i < 8; i++) { const a = i * Math.PI / 4; m += `<ellipse cx="${(47 * Math.cos(a)).toFixed(1)}" cy="${(47 * Math.sin(a)).toFixed(1)}" rx="17" ry="7" transform="rotate(${i * 45} ${(47 * Math.cos(a)).toFixed(1)} ${(47 * Math.sin(a)).toFixed(1)})" stroke-width=".7"/>`; }
+  m += '</g><g fill="#f5c04a" fill-opacity=".7" font-size="15" text-anchor="middle" dominant-baseline="central">';
+  RS.forEach((g, i) => { const a = (i + .5) * Math.PI / 6; m += `<text x="${(124 * Math.cos(a)).toFixed(1)}" y="${(124 * Math.sin(a)).toFixed(1)}">${g}</text>`; });
+  m += '</g>';
+  document.querySelectorAll('.mandala,.g-mandala').forEach(el => el.innerHTML = m);
+  // marigold garland swags
+  let g = '<path d="M0 3H520" stroke="#8a5a2b" stroke-width="2"/>';
+  for (let k = 0; k < 4; k++) {
+    const x0 = k * 130, x1 = x0 + 130, cx = x0 + 65; let beads = '';
+    for (let t = 0; t <= 1.0001; t += 1 / 14) { const x = (1 - t) * (1 - t) * x0 + 2 * (1 - t) * t * cx + t * t * x1, y = (1 - t) * (1 - t) * 4 + 2 * (1 - t) * t * 46 + t * t * 4; beads += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="5.2" fill="${Math.round(t * 14) % 2 ? '#ff9f1c' : '#ffcf3a'}"/>`; }
+    g += `<g class="sw" style="animation-delay:${-k * .7}s;transform-origin:${cx}px 0">${beads}<path d="M${cx} 26q-7 18 0 34q7-16 0-34z" fill="#2e7d32"/><path d="M${cx} 28v30" stroke="#1b5e20"/></g>`;
+  }
+  document.querySelector('.garland').innerHTML = g;
+  // floating dust
+  document.querySelectorAll('.dust').forEach(el => { let h = ''; for (let i = 0; i < 16; i++) h += `<i style="left:${Math.random() * 100}%;--d:${7 + Math.random() * 8}s;--w:${-Math.random() * 12}s;--x:${(Math.random() * 60 - 30).toFixed(0)}px;--z:${(2 + Math.random() * 3).toFixed(1)}px"></i>`; el.innerHTML = h; });
+  // gold title letters
+  let dly = .5;
+  document.querySelectorAll('.g-title span').forEach(row => { row.innerHTML = [...row.textContent].map(c => `<span class="ch" style="animation-delay:${(dly += .07).toFixed(2)}s">${c}</span>`).join(''); });
+  // language toggle
+  const paintLang = () => {
+    document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === LANG));
+    $('langBtn').textContent = LANG === 'te' ? 'EN' : 'తె'; $('langBtn').setAttribute('aria-label', LANG === 'te' ? 'Switch to English' : 'తెలుగు లోకి మార్చు');
+  };
+  const setLang = l => { LANG = l; try { localStorage.setItem('loanJathakam.lang', l); } catch {} paintLang(); };
+  paintLang();
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
+  $('langBtn').addEventListener('click', () => { setLang(LANG === 'te' ? 'en' : 'te'); const sec = document.querySelector('main .screen.on'), l = speech(cur); if (l && cur !== 6) { stopVoice(); bubbleSay(l[0], l[1], { quick: true, onStart: () => sayAloud(l[0], l[1], sec) }); } });
+  // loader
+  const LL = ['Calculator ki pooja chestunna… 🪔', 'EMI grahalu align chestunna… 🪐', 'Bank manager ni dhyanam lo chustunna… 📞', 'Amma ki "tinnava?" message pampistunna… 🍛', 'Shani ni rent nunchi bayataki lagutunna… 🏠'];
+  const T = reduceMotion() ? 400 : 2600, t0 = performance.now(); let li = 0;
+  const lineT = setInterval(() => { li = (li + 1) % LL.length; const el = $('lline'); el.textContent = LL[li]; el.style.animation = 'none'; void el.offsetWidth; el.style.animation = ''; }, 650);
+  const tick = now => {
+    const k = Math.min(1, (now - t0) / T), e = 1 - Math.pow(1 - k, 2.2);
+    $('lpct').textContent = Math.round(e * 100); $('lbar').style.width = (e * 100) + '%';
+    if (k < 1) requestAnimationFrame(tick);
+    else { clearInterval(lineT); $('gate').hidden = false; $('loader').classList.add('out'); setTimeout(() => $('loader').remove(), 700); $('enter').focus({ preventScroll: true }); }
+  };
+  requestAnimationFrame(tick);
+  // enter
+  $('enter').addEventListener('click', () => {
+    unlocked = true; bell();
+    $('gate').classList.add('out'); setTimeout(() => $('gate').remove(), 750);
+    stage.classList.add('enter'); document.body.dataset.s = 0;
+    const back = !$('welcome').hidden, n = uname();
+    const first = back
+      ? [`ఓహో, మళ్ళీ నువ్వేనా ${n || 'నాయనా'}! 😄 నీ జాతకం నా దగ్గర భద్రంగా ఉంది.`, `Oho, you're back${n ? ', ' + n : ''}! I kept your jathakam safe.`, 'happy']
+      : ['హ్మ్… ఎవరు నాయనా నా ధ్యానం భంగం చేసింది? 😑', 'Hmm… who disturbed my meditation?', 'shock'];
+    const s0 = speech(0);
+    setTimeout(() => speak(document.querySelector('.screen[data-s="0"]'), back ? [first] : [first, [s0[0], s0[1], 'happy']]), 700);
+  });
+})();
+window.burst = function () {
+  const el = $('burst'); if (!el || reduceMotion()) return; let h = '';
+  for (let i = 0; i < 22; i++) { const a = Math.random() * Math.PI * 2, r = 80 + Math.random() * 120; h += `<i style="--x:${(Math.cos(a) * r).toFixed(0)}px;--y:${(Math.sin(a) * r).toFixed(0)}px;animation-delay:${(Math.random() * .25).toFixed(2)}s"></i>`; }
+  el.innerHTML = h; setTimeout(() => { el.innerHTML = ''; }, 1900);
+};
+
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
